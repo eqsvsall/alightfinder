@@ -1,17 +1,11 @@
 import type {Metadata} from 'next';
-import {Space_Grotesk, Fraunces, JetBrains_Mono} from 'next/font/google';
+import {Space_Grotesk, JetBrains_Mono} from 'next/font/google';
 import './globals.css';
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
   variable: '--font-grotesk',
-});
-
-const fraunces = Fraunces({
-  subsets: ['latin'],
-  weight: ['700', '800'],
-  variable: '--font-fraunces',
 });
 
 const jetbrainsMono = JetBrains_Mono({
@@ -42,11 +36,11 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html
       lang="id"
-      className={`${spaceGrotesk.variable} ${fraunces.variable} ${jetbrainsMono.variable}`}
+      className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <body
         suppressHydrationWarning
-        className="bg-[#f3ebdd] text-[#141210] antialiased selection:bg-[#eadfcb] selection:text-[#141210]"
+        className="bg-[#ece8ff] text-[#111111] antialiased selection:bg-[#ffe27a] selection:text-[#111111]"
         style={{fontFamily: 'var(--font-body), sans-serif'}}
       >
         {children}

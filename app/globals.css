@@ -3,9 +3,9 @@
 :root {
   --font-display: var(--font-grotesk);
   --font-body: var(--font-grotesk);
-  --cream: #f3ebdd;
-  --ink: #141210;
-  --burnt: #c2500a;
+  --cream: #ece8ff;
+  --ink: #111111;
+  --burnt: #d9480f;
 }
 
 html {
@@ -18,7 +18,6 @@ body::-webkit-scrollbar {
 }
 body {
   overflow-x: clip;
-  text-transform: lowercase;
 }
 input,
 textarea,
@@ -40,9 +39,7 @@ html.lenis body {
 
 /* serif for animated headings */
 [data-words] {
-  font-family: var(--font-fraunces), Georgia, serif !important;
   font-weight: 800;
-  letter-spacing: -0.01em;
 }
 .w {
   display: inline-block;
@@ -58,9 +55,9 @@ html.lenis body {
 
 /* soft brutalism: rounded corners on bordered boxes (base layer so rounded-full still wins) */
 @layer base {
-  [class*="border-[#141210]"],
+  [class*="border-[#111111]"],
   [class*="border-[3px]"] {
-    border-radius: 12px;
+    border-radius: 14px;
   }
   header[class*="border-b"],
   footer[class*="border-t"] {

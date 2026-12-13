@@ -119,10 +119,10 @@ export function VtDetailModal({
   };
 
   const getTypeIcon = (type: FilteredPresetLink['type']) => {
-    if (type === 'am_5mb') return <Share2 className="w-4 h-4 text-[#141210] shrink-0" />;
+    if (type === 'am_5mb') return <Share2 className="w-4 h-4 text-[#111111] shrink-0" />;
     if (type === 'xml_drive')
-      return <FileCode2 className="w-4 h-4 text-[#141210] shrink-0" />;
-    return <Music className="w-4 h-4 text-[#141210] shrink-0" />;
+      return <FileCode2 className="w-4 h-4 text-[#111111] shrink-0" />;
+    return <Music className="w-4 h-4 text-[#111111] shrink-0" />;
   };
 
   const getTypeLabel = (type: FilteredPresetLink['type']) => {
@@ -151,21 +151,21 @@ export function VtDetailModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[#141210]/75 p-0 sm:p-6 overflow-y-auto"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[#111111]/75 p-0 sm:p-6 overflow-y-auto"
       role="dialog"
       aria-modal="true"
       aria-labelledby="vt-detail-title"
     >
-      <div className="relative w-full max-w-3xl bg-[#f3ebdd] text-[#141210] border-t-[3px] sm:border-[3px] border-[#141210] shadow-[9px_9px_0px_#141210] overflow-hidden max-h-[94vh] sm:max-h-[90vh] flex flex-col">
+      <div className="relative w-full max-w-3xl bg-[#ece8ff] text-[#111111] border-t-[3px] sm:border-[3px] border-[#111111] shadow-[9px_9px_0px_#111111] overflow-hidden max-h-[94vh] sm:max-h-[90vh] flex flex-col">
         {/* Top Modal Header (Neobrutalist "RIDE DETAILS" / "RIDE CONFIRMED!" style) */}
-        <div className="flex items-start justify-between gap-4 px-5 py-4 border-b-[3px] border-[#141210] bg-[#fffaf0]">
+        <div className="flex items-start justify-between gap-4 px-5 py-4 border-b-[3px] border-[#111111] bg-[#ffffff]">
           <div className="min-w-0 flex-1 space-y-1.5">
             <div className="flex items-center justify-between">
               <button
                 type="button"
                 onClick={onClose}
                 aria-label="Tutup detail VT"
-                className="w-9 h-9 inline-flex items-center justify-center bg-[#fffaf0] text-[#141210] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#eadfcb] transition-colors shrink-0"
+                className="w-9 h-9 inline-flex items-center justify-center bg-[#ffffff] text-[#111111] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#ffe27a] transition-colors shrink-0"
               >
                 <ArrowLeft className="w-4 h-4" />
               </button>
@@ -173,27 +173,27 @@ export function VtDetailModal({
               {/* Decorative Halftone Dot Grid + Diagonal Yellow/Black Squares */}
               <div className="flex items-center gap-3">
                 <div className="relative w-6 h-6 shrink-0" aria-hidden="true">
-                  <span className="absolute top-0 left-0 w-3 h-3 bg-[#141210]" />
-                  <span className="absolute bottom-0 right-0 w-3 h-3 bg-[#eadfcb] border border-[#141210]" />
+                  <span className="absolute top-0 left-0 w-3 h-3 bg-[#111111]" />
+                  <span className="absolute bottom-0 right-0 w-3 h-3 bg-[#ffe27a] border border-[#111111]" />
                 </div>
                 <div
                   aria-hidden="true"
                   className="w-8 h-8 opacity-80"
                   style={{
-                    backgroundImage: 'radial-gradient(#141210 1.25px, transparent 1.25px)',
+                    backgroundImage: 'radial-gradient(#111111 1.25px, transparent 1.25px)',
                     backgroundSize: '5px 5px',
                   }}
                 />
               </div>
             </div>
 
-            <div className="pt-1 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-normal text-[#141210]/70">
-              <BookMarked className="w-3.5 h-3.5 text-[#c2500a] shrink-0" />
-              <span className="font-mono text-[#141210]">
+            <div className="pt-1 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-normal text-[#111111]/70">
+              <BookMarked className="w-3.5 h-3.5 text-[#d9480f] shrink-0" />
+              <span className="font-mono text-[#111111]">
                 {entry.creatorHandle.replace(/^@/, '')}
               </span>
               <span>·</span>
-              <span className="px-1.5 py-0.5 bg-[#eadfcb] text-[#141210] border border-[#141210]">
+              <span className="px-1.5 py-0.5 bg-[#ffe27a] text-[#111111] border border-[#111111]">
                 {entry.platform === 'tiktok' ? 'TIKTOK VT' : 'YOUTUBE'}
               </span>
               <span>·</span>
@@ -204,7 +204,7 @@ export function VtDetailModal({
 
             <h2
               id="vt-detail-title"
-              className="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-[#141210] leading-tight line-clamp-2"
+              className="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-[#111111] leading-tight line-clamp-2"
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
               {entry.vtTitle}
@@ -213,17 +213,17 @@ export function VtDetailModal({
         </div>
 
         {/* Highlight Yellow Banner (Matches "John Smith / STANDARD $12.50" yellow card in IMG_1220.jpeg) */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-5 py-3 border-b-[3px] border-[#141210] bg-[#eadfcb]">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-5 py-3 border-b-[3px] border-[#111111] bg-[#ffe27a]">
           <div className="space-y-0.5 min-w-0">
-            <div className="text-[11px] font-extrabold uppercase tracking-normal text-[#141210]/80">
+            <div className="text-[11px] font-extrabold uppercase tracking-normal text-[#111111]/80">
               SOUND &amp; METRIK POPULER
             </div>
-            <div className="text-sm sm:text-base font-extrabold text-[#141210] truncate">
+            <div className="text-sm sm:text-base font-extrabold text-[#111111] truncate">
               {entry.soundName}
             </div>
-            <div className="flex flex-wrap items-center gap-3 text-xs font-mono font-bold tabular-nums text-[#141210]">
-              <span className="inline-flex items-center gap-1 bg-[#fffaf0] px-2 py-0.5 border border-[#141210]">
-                <Heart className="w-3 h-3 text-[#c2500a] fill-[#c2500a]" />
+            <div className="flex flex-wrap items-center gap-3 text-xs font-mono font-bold tabular-nums text-[#111111]">
+              <span className="inline-flex items-center gap-1 bg-[#ffffff] px-2 py-0.5 border border-[#111111]">
+                <Heart className="w-3 h-3 text-[#d9480f] fill-[#d9480f]" />
                 {entry.likesCount.toLocaleString('id-ID')} Like
               </span>
               <span className="inline-flex items-center gap-1">
@@ -241,10 +241,10 @@ export function VtDetailModal({
             <button
               type="button"
               onClick={() => onToggleSave(entry)}
-              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] transition-colors whitespace-nowrap shrink-0 ${
+              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] transition-colors whitespace-nowrap shrink-0 ${
                 isSaved
-                  ? 'bg-[#141210] text-[#eadfcb]'
-                  : 'bg-[#fffaf0] text-[#141210] hover:bg-[#141210] hover:text-white'
+                  ? 'bg-[#111111] text-[#ffe27a]'
+                  : 'bg-[#ffffff] text-[#111111] hover:bg-[#111111] hover:text-white'
               }`}
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
@@ -264,7 +264,7 @@ export function VtDetailModal({
             <button
               type="button"
               onClick={handleCopyAllLinks}
-              className="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-extrabold uppercase tracking-normal text-white bg-[#c2500a] hover:bg-[#9a3e05] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-extrabold uppercase tracking-normal text-white bg-[#d9480f] hover:bg-[#b53a0a] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] transition-colors whitespace-nowrap shrink-0"
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
               {copiedId === 'all-links' ? (
@@ -283,15 +283,15 @@ export function VtDetailModal({
         </div>
 
         {/* Navigation Tabs inside Detail Modal */}
-        <div className="flex items-center justify-between gap-2 px-5 py-2.5 bg-[#fffaf0] border-b-[3px] border-[#141210]">
+        <div className="flex items-center justify-between gap-2 px-5 py-2.5 bg-[#ffffff] border-b-[3px] border-[#111111]">
           <div className="grid grid-cols-3 sm:flex items-center gap-1.5 w-full sm:w-auto">
             <button
               type="button"
               onClick={() => setActiveTab('links')}
-              className={`px-3 py-1.5 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#141210] transition-colors whitespace-nowrap text-center ${
+              className={`px-3 py-1.5 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#111111] transition-colors whitespace-nowrap text-center ${
                 activeTab === 'links'
-                  ? 'bg-[#141210] text-[#eadfcb] shadow-[3px_3px_0px_#c2500a]'
-                  : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
+                  ? 'bg-[#111111] text-[#ffe27a] shadow-[3px_3px_0px_#d9480f]'
+                  : 'bg-[#ece8ff] text-[#111111] hover:bg-[#ffe27a]'
               }`}
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
@@ -300,10 +300,10 @@ export function VtDetailModal({
             <button
               type="button"
               onClick={() => setActiveTab('raw')}
-              className={`px-3 py-1.5 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#141210] transition-colors whitespace-nowrap text-center ${
+              className={`px-3 py-1.5 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#111111] transition-colors whitespace-nowrap text-center ${
                 activeTab === 'raw'
-                  ? 'bg-[#141210] text-[#eadfcb] shadow-[3px_3px_0px_#c2500a]'
-                  : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
+                  ? 'bg-[#111111] text-[#ffe27a] shadow-[3px_3px_0px_#d9480f]'
+                  : 'bg-[#ece8ff] text-[#111111] hover:bg-[#ffe27a]'
               }`}
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
@@ -313,10 +313,10 @@ export function VtDetailModal({
               <button
                 type="button"
                 onClick={() => setActiveTab('xml')}
-                className={`px-3 py-1.5 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#141210] transition-colors whitespace-nowrap text-center ${
+                className={`px-3 py-1.5 text-xs font-extrabold uppercase tracking-normal border-[3px] border-[#111111] transition-colors whitespace-nowrap text-center ${
                   activeTab === 'xml'
-                    ? 'bg-[#141210] text-[#eadfcb] shadow-[3px_3px_0px_#c2500a]'
-                    : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
+                    ? 'bg-[#111111] text-[#ffe27a] shadow-[3px_3px_0px_#d9480f]'
+                    : 'bg-[#ece8ff] text-[#111111] hover:bg-[#ffe27a]'
                 }`}
                 style={{fontFamily: 'var(--font-display), sans-serif'}}
               >
@@ -325,8 +325,8 @@ export function VtDetailModal({
             )}
           </div>
 
-          <div className="hidden md:flex items-center gap-1.5 text-xs font-bold text-[#141210] shrink-0">
-            <ShieldCheck className="w-4 h-4 text-[#c2500a]" />
+          <div className="hidden md:flex items-center gap-1.5 text-xs font-bold text-[#111111] shrink-0">
+            <ShieldCheck className="w-4 h-4 text-[#d9480f]" />
             <span>
               {summary.am5mbCount}× 5MB · {summary.xmlCount}× XML · {summary.soundCount}× Sound
             </span>
@@ -334,17 +334,17 @@ export function VtDetailModal({
         </div>
 
         {/* Modal Body Content */}
-        <div className="p-4 sm:p-5 overflow-y-auto space-y-5 flex-1 bg-[#f3ebdd]">
+        <div className="p-4 sm:p-5 overflow-y-auto space-y-5 flex-1 bg-[#ece8ff]">
           {activeTab === 'links' && (
             <div className="space-y-5">
               {/* Embedded VT Video Preview Panel */}
-              <div className="border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] overflow-hidden bg-[#fffaf0]">
-                <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 bg-[#fffaf0] border-b-[3px] border-[#141210] text-xs">
+              <div className="border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] overflow-hidden bg-[#ffffff]">
+                <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 bg-[#ffffff] border-b-[3px] border-[#111111] text-xs">
                   <div className="flex items-center gap-2">
-                    <span className="w-3 h-3 bg-[#c2500a] border border-[#141210] inline-block" />
-                    <Video className="w-4 h-4 text-[#141210] shrink-0" />
+                    <span className="w-3 h-3 bg-[#d9480f] border border-[#111111] inline-block" />
+                    <Video className="w-4 h-4 text-[#111111] shrink-0" />
                     <span
-                      className="font-extrabold uppercase tracking-normal text-sm text-[#141210]"
+                      className="font-extrabold uppercase tracking-normal text-sm text-[#111111]"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
                       {entry.platform === 'tiktok'
@@ -354,14 +354,14 @@ export function VtDetailModal({
                   </div>
 
                   <div className="flex items-center gap-2">
-                    <span className="px-2 py-0.5 text-[11px] font-bold uppercase bg-[#eadfcb] text-[#141210] border border-[#141210]">
+                    <span className="px-2 py-0.5 text-[11px] font-bold uppercase bg-[#ffe27a] text-[#111111] border border-[#111111]">
                       {entry.platform === 'tiktok' ? 'Player TikTok VT' : 'Player YouTube'}
                     </span>
 
                     <button
                       type="button"
                       onClick={() => setShowVideoPlayer((prev) => !prev)}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-[#141210] bg-[#fffaf0] hover:bg-[#141210] hover:text-white border-[3px] border-[#141210] transition-colors"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-[#111111] bg-[#ffffff] hover:bg-[#111111] hover:text-white border-[3px] border-[#111111] transition-colors"
                     >
                       {showVideoPlayer ? (
                         <>
@@ -379,7 +379,7 @@ export function VtDetailModal({
                 </div>
 
                 {showVideoPlayer && (
-                  <div className="relative w-full bg-[#141210]">
+                  <div className="relative w-full bg-[#111111]">
                     {activeEmbedUrl ? (
                       <div
                         className={`relative w-full mx-auto ${
@@ -389,9 +389,9 @@ export function VtDetailModal({
                         }`}
                       >
                         {isIframeLoading && (
-                          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#f3ebdd] text-[#141210] z-10">
-                            <div className="w-12 h-12 bg-[#eadfcb] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] flex items-center justify-center">
-                              <Play className="w-6 h-6 text-[#141210] fill-current" />
+                          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#ece8ff] text-[#111111] z-10">
+                            <div className="w-12 h-12 bg-[#ffe27a] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] flex items-center justify-center">
+                              <Play className="w-6 h-6 text-[#111111] fill-current" />
                             </div>
                             <span className="text-xs font-bold uppercase tracking-normal">
                               {entry.platform === 'tiktok'
@@ -411,8 +411,8 @@ export function VtDetailModal({
                         />
                       </div>
                     ) : (
-                      <div className="p-6 text-center space-y-2 bg-[#f3ebdd]">
-                        <p className="text-xs font-medium text-[#141210]">
+                      <div className="p-6 text-center space-y-2 bg-[#ece8ff]">
+                        <p className="text-xs font-medium text-[#111111]">
                           Pratinjau langsung dapat dibuka melalui tautan resmi di bawah:
                         </p>
                         <div className="flex items-center justify-center gap-2 pt-1">
@@ -421,7 +421,7 @@ export function VtDetailModal({
                               href={tiktokHref}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase bg-[#eadfcb] text-[#141210] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210]"
+                              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase bg-[#ffe27a] text-[#111111] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111]"
                             >
                               <span>Tonton VT di TikTok</span>
                               <ExternalLink className="w-3.5 h-3.5" />
@@ -431,7 +431,7 @@ export function VtDetailModal({
                               href={youtubeHref}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase bg-[#eadfcb] text-[#141210] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210]"
+                              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase bg-[#ffe27a] text-[#111111] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111]"
                             >
                               <span>Tonton Video di YouTube</span>
                               <ExternalLink className="w-3.5 h-3.5" />
@@ -447,61 +447,61 @@ export function VtDetailModal({
               {/* Grouped Preset Links (Pickup -> Dropoff Route Box style) */}
               {Object.entries(groupedLinks).map(([groupName, groupItems]) => (
                 <div key={groupName} className="space-y-2">
-                  <div className="flex items-center justify-between border-b-[3px] border-[#141210] pb-1">
+                  <div className="flex items-center justify-between border-b-[3px] border-[#111111] pb-1">
                     <h3
-                      className="text-sm font-extrabold uppercase tracking-normal text-[#141210]"
+                      className="text-sm font-extrabold uppercase tracking-normal text-[#111111]"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
                       Paket Link: {groupName}
                     </h3>
-                    <span className="text-xs text-[#c2500a] font-mono font-bold tabular-nums">
+                    <span className="text-xs text-[#d9480f] font-mono font-bold tabular-nums">
                       {groupItems.length} tautan valid
                     </span>
                   </div>
 
-                  <div className="divide-y-2 divide-[#141210] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] bg-[#fffaf0]">
+                  <div className="divide-y-2 divide-[#111111] border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] bg-[#ffffff]">
                     {groupItems.map((link, lIdx) => (
                       <div
                         key={link.id}
-                        className="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#eadfcb]/15 transition-colors"
+                        className="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#ffe27a]/15 transition-colors"
                       >
                         <div className="min-w-0 flex-1 flex items-start gap-3">
                           {/* Orange/Black Route Node */}
                           <div className="flex flex-col items-center pt-1 shrink-0" aria-hidden="true">
                             <span
-                              className={`w-3 h-3 border border-[#141210] ${
-                                lIdx % 2 === 0 ? 'bg-[#c2500a]' : 'bg-[#141210]'
+                              className={`w-3 h-3 border border-[#111111] ${
+                                lIdx % 2 === 0 ? 'bg-[#d9480f]' : 'bg-[#111111]'
                               }`}
                             />
                             {lIdx < groupItems.length - 1 && (
-                              <span className="w-0.5 h-5 border-l-[3px] border-dashed border-[#141210]/40 mt-1" />
+                              <span className="w-0.5 h-5 border-l-[3px] border-dashed border-[#111111]/40 mt-1" />
                             )}
                           </div>
 
                           <div className="min-w-0 flex-1">
-                            <div className="flex flex-wrap items-center gap-1.5 text-xs text-[#141210] mb-1">
+                            <div className="flex flex-wrap items-center gap-1.5 text-xs text-[#111111] mb-1">
                               {getTypeIcon(link.type)}
                               <span className="font-extrabold uppercase tracking-wide">
                                 {link.label}
                               </span>
                               <span aria-hidden="true">·</span>
-                              <span className="font-semibold text-[#141210]/70">
+                              <span className="font-semibold text-[#111111]/70">
                                 {getTypeLabel(link.type)}
                               </span>
                               <span aria-hidden="true">·</span>
-                              <span className="font-mono text-[#141210]/60">{link.host}</span>
+                              <span className="font-mono text-[#111111]/60">{link.host}</span>
                             </div>
                             <a
                               href={link.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="block font-mono text-xs font-semibold text-[#141210] underline decoration-[#c2500a] decoration-2 hover:bg-[#eadfcb] break-all"
+                              className="block font-mono text-xs font-semibold text-[#111111] underline decoration-[#d9480f] decoration-2 hover:bg-[#ffe27a] break-all"
                             >
                               {link.url}
                             </a>
                             {link.xmlMeta && (
-                              <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-[#141210]/70 font-mono tabular-nums">
-                                <span className="font-bold text-[#141210]">{link.xmlMeta.fileName}</span>
+                              <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-[#111111]/70 font-mono tabular-nums">
+                                <span className="font-bold text-[#111111]">{link.xmlMeta.fileName}</span>
                                 <span aria-hidden="true">·</span>
                                 <span>
                                   {link.xmlMeta.width}×{link.xmlMeta.height}
@@ -522,7 +522,7 @@ export function VtDetailModal({
                                 setSelectedXmlLinkIndex(idx >= 0 ? idx : 0);
                                 setActiveTab('xml');
                               }}
-                              className="px-2.5 py-1.5 text-xs font-bold text-[#141210] bg-[#f3ebdd] hover:bg-[#eadfcb] border-[3px] border-[#141210] transition-colors whitespace-nowrap shrink-0"
+                              className="px-2.5 py-1.5 text-xs font-bold text-[#111111] bg-[#ece8ff] hover:bg-[#ffe27a] border-[3px] border-[#111111] transition-colors whitespace-nowrap shrink-0"
                             >
                               Lihat XML
                             </button>
@@ -531,11 +531,11 @@ export function VtDetailModal({
                           <button
                             type="button"
                             onClick={() => handleCopy(link.url, link.id)}
-                            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-bold text-[#141210] bg-[#fffaf0] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#eadfcb] transition-colors whitespace-nowrap shrink-0"
+                            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-bold text-[#111111] bg-[#ffffff] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#ffe27a] transition-colors whitespace-nowrap shrink-0"
                           >
                             {copiedId === link.id ? (
                               <>
-                                <Check className="w-3.5 h-3.5 text-[#c2500a]" />
+                                <Check className="w-3.5 h-3.5 text-[#d9480f]" />
                                 Disalin
                               </>
                             ) : (
@@ -551,7 +551,7 @@ export function VtDetailModal({
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={`Buka ${link.label}`}
-                            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold text-[#141210] bg-[#eadfcb] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#141210] hover:text-white transition-colors whitespace-nowrap shrink-0"
+                            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold text-[#111111] bg-[#ffe27a] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#111111] hover:text-white transition-colors whitespace-nowrap shrink-0"
                           >
                             <span>Buka</span>
                             <ExternalLink className="w-3.5 h-3.5" />
@@ -567,18 +567,18 @@ export function VtDetailModal({
 
           {activeTab === 'raw' && (
             <div className="space-y-3">
-              <div className="flex items-center justify-between text-xs font-bold text-[#141210]">
+              <div className="flex items-center justify-between text-xs font-bold text-[#111111]">
                 <span>
                   Teks dari{' '}
                   {entry.sourceLocation === 'description'
                     ? 'Deskripsi Video'
                     : 'Komentar Disematkan'}
                 </span>
-                <span className="font-mono tabular-nums text-[#c2500a]">
+                <span className="font-mono tabular-nums text-[#d9480f]">
                   {entry.links.length} link preset diekstrak
                 </span>
               </div>
-              <pre className="p-4 bg-[#fffaf0] text-[#141210] font-mono text-xs leading-relaxed whitespace-pre-wrap break-all overflow-x-auto border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210]">
+              <pre className="p-4 bg-[#ffffff] text-[#111111] font-mono text-xs leading-relaxed whitespace-pre-wrap break-all overflow-x-auto border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111]">
                 {entry.rawText}
               </pre>
             </div>
@@ -588,17 +588,17 @@ export function VtDetailModal({
             <div className="space-y-4">
               {xmlLinks.length > 1 && (
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs font-bold uppercase text-[#141210]">Pilih File XML:</span>
+                  <span className="text-xs font-bold uppercase text-[#111111]">Pilih File XML:</span>
                   <div className="flex flex-wrap gap-1.5">
                     {xmlLinks.map((xl, idx) => (
                       <button
                         key={xl.id}
                         type="button"
                         onClick={() => setSelectedXmlLinkIndex(idx)}
-                        className={`px-2.5 py-1 text-xs font-mono font-bold border-[3px] border-[#141210] transition-colors ${
+                        className={`px-2.5 py-1 text-xs font-mono font-bold border-[3px] border-[#111111] transition-colors ${
                           selectedXmlLinkIndex === idx
-                            ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                            : 'bg-[#fffaf0] text-[#141210] hover:bg-[#eadfcb]/40'
+                            ? 'bg-[#ffe27a] text-[#111111] shadow-[3px_3px_0px_#111111]'
+                            : 'bg-[#ffffff] text-[#111111] hover:bg-[#ffe27a]/40'
                         }`}
                       >
                         {xl.label}
@@ -608,29 +608,29 @@ export function VtDetailModal({
                 </div>
               )}
 
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] text-xs">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 bg-[#ffffff] border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] text-xs">
                 <div>
-                  <span className="text-[#141210]/60 font-bold uppercase block">Nama Dokumen XML</span>
-                  <span className="font-mono font-bold text-[#141210] break-all">
+                  <span className="text-[#111111]/60 font-bold uppercase block">Nama Dokumen XML</span>
+                  <span className="font-mono font-bold text-[#111111] break-all">
                     {currentXmlMeta.fileName}
                   </span>
                 </div>
                 <div>
-                  <span className="text-[#141210]/60 font-bold uppercase block">Resolusi &amp; FPS</span>
-                  <span className="font-mono font-bold text-[#141210] tabular-nums">
+                  <span className="text-[#111111]/60 font-bold uppercase block">Resolusi &amp; FPS</span>
+                  <span className="font-mono font-bold text-[#111111] tabular-nums">
                     {currentXmlMeta.width}×{currentXmlMeta.height} · {currentXmlMeta.fps} FPS
                   </span>
                 </div>
                 <div>
-                  <span className="text-[#141210]/60 font-bold uppercase block">Durasi Scene</span>
-                  <span className="font-mono font-bold text-[#c2500a] tabular-nums">
+                  <span className="text-[#111111]/60 font-bold uppercase block">Durasi Scene</span>
+                  <span className="font-mono font-bold text-[#d9480f] tabular-nums">
                     {(currentXmlMeta.totalTimeMs / 1000).toFixed(2)} dtk (
                     {currentXmlMeta.totalTimeMs} ms)
                   </span>
                 </div>
                 <div>
-                  <span className="text-[#141210]/60 font-bold uppercase block">Versi Alight Motion</span>
-                  <span className="font-mono font-bold text-[#141210]">
+                  <span className="text-[#111111]/60 font-bold uppercase block">Versi Alight Motion</span>
+                  <span className="font-mono font-bold text-[#111111]">
                     v{currentXmlMeta.amVersion}
                   </span>
                 </div>
@@ -638,7 +638,7 @@ export function VtDetailModal({
 
               <div className="space-y-2">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-bold uppercase text-[#141210]">
+                  <span className="text-xs font-bold uppercase text-[#111111]">
                     Struktur Dokumen XML Alight Motion (drive.google.com preview)
                   </span>
                   <button
@@ -646,7 +646,7 @@ export function VtDetailModal({
                     onClick={() =>
                       handleCopy(currentXmlMeta.rawXmlPreview, 'copy-xml-code')
                     }
-                    className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold text-[#141210] bg-[#eadfcb] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] shrink-0"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold text-[#111111] bg-[#ffe27a] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] shrink-0"
                   >
                     {copiedId === 'copy-xml-code' ? (
                       <>
@@ -661,7 +661,7 @@ export function VtDetailModal({
                     )}
                   </button>
                 </div>
-                <pre className="p-4 bg-[#fffaf0] text-[#141210] font-mono text-xs leading-relaxed whitespace-pre-wrap break-all border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210]">
+                <pre className="p-4 bg-[#ffffff] text-[#111111] font-mono text-xs leading-relaxed whitespace-pre-wrap break-all border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111]">
                   {currentXmlMeta.rawXmlPreview}
                 </pre>
               </div>
@@ -670,14 +670,14 @@ export function VtDetailModal({
         </div>
 
         {/* Modal Footer with Neobrutalist Split Action Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-t-[3px] border-[#141210] bg-[#fffaf0] text-xs">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-t-[3px] border-[#111111] bg-[#ffffff] text-xs">
           <div className="flex flex-wrap items-center gap-2">
             {entry.platform === 'tiktok' ? (
               <a
                 href={tiktokHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-2 font-bold uppercase tracking-normal text-[#141210] bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#eadfcb] transition-colors whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 px-3 py-2 font-bold uppercase tracking-normal text-[#111111] bg-[#ece8ff] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#ffe27a] transition-colors whitespace-nowrap"
                 style={{fontFamily: 'var(--font-display), sans-serif'}}
               >
                 <span>Buka VT di TikTok</span>
@@ -688,7 +688,7 @@ export function VtDetailModal({
                 href={youtubeHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-2 font-bold uppercase tracking-normal text-[#141210] bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#eadfcb] transition-colors whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 px-3 py-2 font-bold uppercase tracking-normal text-[#111111] bg-[#ece8ff] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#ffe27a] transition-colors whitespace-nowrap"
                 style={{fontFamily: 'var(--font-display), sans-serif'}}
               >
                 <span>Buka Video di YouTube</span>
@@ -700,7 +700,7 @@ export function VtDetailModal({
           <button
             type="button"
             onClick={onClose}
-            className="inline-flex items-stretch border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#eadfcb] hover:bg-[#dccfb3] text-[#141210] ml-auto"
+            className="inline-flex items-stretch border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] bg-[#ffe27a] hover:bg-[#ffd23f] text-[#111111] ml-auto"
           >
             <span
               className="px-4 py-1.5 text-sm font-extrabold uppercase tracking-normal flex items-center"
@@ -708,7 +708,7 @@ export function VtDetailModal({
             >
               Selesai
             </span>
-            <span className="px-2.5 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
+            <span className="px-2.5 bg-[#111111] text-white flex items-center justify-center border-l-[3px] border-[#111111]">
               <ArrowRight className="w-4 h-4" />
             </span>
           </button>

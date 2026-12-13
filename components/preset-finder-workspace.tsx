@@ -75,12 +75,12 @@ const PRESET_CATEGORIES: Array<{
   shortLabel: string;
   dotColor: string;
 }> = [
-  {id: 'all', label: 'Semua Kategori', shortLabel: 'Semua', dotColor: '#141210'},
-  {id: 'jj_presets', label: 'JJ Presets', shortLabel: 'JJ Presets', dotColor: '#eadfcb'},
-  {id: 'cinematic', label: 'Cinematic', shortLabel: 'Cinematic', dotColor: '#c2500a'},
-  {id: 'color_grading', label: 'Color Grading', shortLabel: 'Color Grading', dotColor: '#eadfcb'},
-  {id: 'velocity', label: 'Velocity & Slowmo', shortLabel: 'Velocity', dotColor: '#141210'},
-  {id: 'gameplay', label: 'Gameplay ML/FF', shortLabel: 'Gameplay', dotColor: '#c2500a'},
+  {id: 'all', label: 'Semua Kategori', shortLabel: 'Semua', dotColor: '#111111'},
+  {id: 'jj_presets', label: 'JJ Presets', shortLabel: 'JJ Presets', dotColor: '#ffe27a'},
+  {id: 'cinematic', label: 'Cinematic', shortLabel: 'Cinematic', dotColor: '#d9480f'},
+  {id: 'color_grading', label: 'Color Grading', shortLabel: 'Color Grading', dotColor: '#ffe27a'},
+  {id: 'velocity', label: 'Velocity & Slowmo', shortLabel: 'Velocity', dotColor: '#111111'},
+  {id: 'gameplay', label: 'Gameplay ML/FF', shortLabel: 'Gameplay', dotColor: '#d9480f'},
 ];
 
 const TRENDING_CATEGORIES = [
@@ -111,16 +111,16 @@ function NeobrutalistHeroIllustration() {
       aria-hidden="true"
     >
       {/* Background City / Studio Equalizer Silhouette (like the light gray skyline in IMG_1220.jpeg) */}
-      <rect x="28" y="22" width="26" height="88" fill="#e0d5bf" />
-      <rect x="60" y="8" width="32" height="102" fill="#e0d5bf" />
-      <rect x="98" y="34" width="24" height="76" fill="#e0d5bf" />
-      <rect x="128" y="16" width="36" height="94" fill="#e0d5bf" />
-      <rect x="170" y="28" width="28" height="82" fill="#e0d5bf" />
-      <rect x="204" y="14" width="30" height="96" fill="#e0d5bf" />
+      <rect x="28" y="22" width="26" height="88" fill="#d6d0f5" />
+      <rect x="60" y="8" width="32" height="102" fill="#d6d0f5" />
+      <rect x="98" y="34" width="24" height="76" fill="#d6d0f5" />
+      <rect x="128" y="16" width="36" height="94" fill="#d6d0f5" />
+      <rect x="170" y="28" width="28" height="82" fill="#d6d0f5" />
+      <rect x="204" y="14" width="30" height="96" fill="#d6d0f5" />
 
       {/* Ground Shadow & Road Line */}
-      <ellipse cx="142" cy="118" rx="116" ry="8" fill="#141210" />
-      <line x1="10" y1="118" x2="270" y2="118" stroke="#141210" strokeWidth="3" />
+      <ellipse cx="142" cy="118" rx="116" ry="8" fill="#111111" />
+      <line x1="10" y1="118" x2="270" y2="118" stroke="#111111" strokeWidth="3" />
 
       {/* Top Roof Sign ("AM 5MB" like "TAXI" roof badge in IMG_1220.jpeg) */}
       <rect
@@ -128,15 +128,15 @@ function NeobrutalistHeroIllustration() {
         y="30"
         width="54"
         height="16"
-        fill="#141210"
-        stroke="#141210"
+        fill="#111111"
+        stroke="#111111"
         strokeWidth="2.5"
       />
       <text
         x="141"
         y="41.5"
         textAnchor="middle"
-        fill="#fffaf0"
+        fill="#ffffff"
         fontSize="9.5"
         fontWeight="800"
         fontFamily="monospace"
@@ -148,36 +148,36 @@ function NeobrutalistHeroIllustration() {
       {/* Upper Cabin Frame */}
       <path
         d="M68 74 L90 46 L192 46 L214 74 Z"
-        fill="#eadfcb"
-        stroke="#141210"
+        fill="#ffe27a"
+        stroke="#111111"
         strokeWidth="3"
         strokeLinejoin="round"
       />
       {/* Cabin Windows */}
       <path
         d="M78 71 L94 51 L136 51 L136 71 Z"
-        fill="#fffaf0"
-        stroke="#141210"
+        fill="#ffffff"
+        stroke="#111111"
         strokeWidth="2.5"
         strokeLinejoin="round"
       />
       <path
         d="M144 71 L144 51 L186 51 L202 71 Z"
-        fill="#fffaf0"
-        stroke="#141210"
+        fill="#ffffff"
+        stroke="#111111"
         strokeWidth="2.5"
         strokeLinejoin="round"
       />
 
-      {/* Main Cruiser Body in Taxi Yellow (#eadfcb) */}
+      {/* Main Cruiser Body in Taxi Yellow (#ffe27a) */}
       <rect
         x="34"
         y="74"
         width="214"
         height="34"
         rx="4"
-        fill="#eadfcb"
-        stroke="#141210"
+        fill="#ffe27a"
+        stroke="#111111"
         strokeWidth="3"
       />
 
@@ -190,14 +190,14 @@ function NeobrutalistHeroIllustration() {
               y={84}
               width="6"
               height="5"
-              fill={i % 2 === 0 ? '#141210' : '#fffaf0'}
+              fill={i % 2 === 0 ? '#111111' : '#ffffff'}
             />
             <rect
               x={56 + i * 12}
               y={89}
               width="6"
               height="5"
-              fill={i % 2 === 0 ? '#fffaf0' : '#141210'}
+              fill={i % 2 === 0 ? '#ffffff' : '#111111'}
             />
           </React.Fragment>
         ))}
@@ -207,7 +207,7 @@ function NeobrutalistHeroIllustration() {
           width="168"
           height="10"
           fill="none"
-          stroke="#141210"
+          stroke="#111111"
           strokeWidth="1.5"
         />
       </g>
@@ -218,8 +218,8 @@ function NeobrutalistHeroIllustration() {
         y="80"
         width="10"
         height="12"
-        fill="#fffaf0"
-        stroke="#141210"
+        fill="#ffffff"
+        stroke="#111111"
         strokeWidth="2.5"
       />
       <rect
@@ -227,8 +227,8 @@ function NeobrutalistHeroIllustration() {
         y="80"
         width="10"
         height="12"
-        fill="#c2500a"
-        stroke="#141210"
+        fill="#d9480f"
+        stroke="#111111"
         strokeWidth="2.5"
       />
 
@@ -238,8 +238,8 @@ function NeobrutalistHeroIllustration() {
         y="98"
         width="22"
         height="8"
-        fill="#fffaf0"
-        stroke="#141210"
+        fill="#ffffff"
+        stroke="#111111"
         strokeWidth="2.5"
       />
       <rect
@@ -247,32 +247,32 @@ function NeobrutalistHeroIllustration() {
         y="98"
         width="20"
         height="8"
-        fill="#fffaf0"
-        stroke="#141210"
+        fill="#ffffff"
+        stroke="#111111"
         strokeWidth="2.5"
       />
 
       {/* Wheels with Keyframe Diamond Centers */}
-      <circle cx="82" cy="108" r="14" fill="#141210" />
-      <circle cx="82" cy="108" r="7" fill="#fffaf0" />
+      <circle cx="82" cy="108" r="14" fill="#111111" />
+      <circle cx="82" cy="108" r="7" fill="#ffffff" />
       <rect
         x="79"
         y="105"
         width="6"
         height="6"
         transform="rotate(45 82 108)"
-        fill="#c2500a"
+        fill="#d9480f"
       />
 
-      <circle cx="202" cy="108" r="14" fill="#141210" />
-      <circle cx="202" cy="108" r="7" fill="#fffaf0" />
+      <circle cx="202" cy="108" r="14" fill="#111111" />
+      <circle cx="202" cy="108" r="7" fill="#ffffff" />
       <rect
         x="199"
         y="105"
         width="6"
         height="6"
         transform="rotate(45 202 108)"
-        fill="#c2500a"
+        fill="#d9480f"
       />
     </svg>
   );
@@ -297,8 +297,8 @@ function CreatorProfileAvatar({
     hash = (hash * 31 + cleanHandle.charCodeAt(i)) | 0;
   }
   const absHash = Math.abs(hash);
-  const bgPalette = ['#FFE066', '#FFD2B3', '#C3F0CA', '#CDE4FF', '#F3D9FA', '#eadfcb'];
-  const shirtPalette = ['#c2500a', '#141210', '#2563EB', '#16A34A', '#D97706', '#DC2626'];
+  const bgPalette = ['#FFE066', '#FFD2B3', '#C3F0CA', '#CDE4FF', '#F3D9FA', '#ffe27a'];
+  const shirtPalette = ['#d9480f', '#111111', '#2563EB', '#16A34A', '#D97706', '#DC2626'];
   const skinPalette = ['#FFDFC4', '#F0C8A0', '#FFDCB1', '#E8B88A'];
   const bgColor = bgPalette[absHash % bgPalette.length];
   const shirtColor = shirtPalette[(absHash >> 2) % shirtPalette.length];
@@ -312,14 +312,14 @@ function CreatorProfileAvatar({
       rel="noopener noreferrer"
       aria-label={`Profil ${entry.platform === 'tiktok' ? 'TikTok' : 'YouTube'} @${cleanHandle}`}
       title={`Buka profil ${entry.platform === 'tiktok' ? 'TikTok' : 'YouTube'} @${cleanHandle}`}
-      className="group relative w-16 h-[72px] sm:w-[74px] sm:h-[78px] border-[3px] border-[#141210] bg-[#fffaf0] shadow-[4px_4px_0px_#141210] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0px_#141210] transition-all flex flex-col justify-between overflow-hidden shrink-0"
+      className="group relative w-16 h-[72px] sm:w-[74px] sm:h-[78px] border-[3px] border-[#111111] bg-[#ffffff] shadow-[4px_4px_0px_#111111] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0px_#111111] transition-all flex flex-col justify-between overflow-hidden shrink-0"
     >
       {/* Top-right Platform Badge (YT / TT) */}
       <span
-        className={`absolute top-0 right-0 z-10 px-1 py-0.5 text-[9px] font-mono font-extrabold uppercase leading-none border-b-[3px] border-l-[3px] border-[#141210] ${
+        className={`absolute top-0 right-0 z-10 px-1 py-0.5 text-[9px] font-mono font-extrabold uppercase leading-none border-b-[3px] border-l-[3px] border-[#111111] ${
           entry.platform === 'tiktok'
-            ? 'bg-[#141210] text-[#eadfcb]'
-            : 'bg-[#c2500a] text-white'
+            ? 'bg-[#111111] text-[#ffe27a]'
+            : 'bg-[#d9480f] text-white'
         }`}
       >
         {entry.platform === 'tiktok' ? 'TT' : 'YT'}
@@ -340,9 +340,9 @@ function CreatorProfileAvatar({
             cx="32"
             cy="26"
             r="21"
-            fill="#fffaf0"
+            fill="#ffffff"
             fillOpacity="0.55"
-            stroke="#141210"
+            stroke="#111111"
             strokeWidth="1.5"
             strokeDasharray="3 2"
           />
@@ -351,14 +351,14 @@ function CreatorProfileAvatar({
           <path
             d="M8 54 C9 38, 55 38, 56 54 Z"
             fill={shirtColor}
-            stroke="#141210"
+            stroke="#111111"
             strokeWidth="2.5"
           />
           {/* Hoodie V-neck / Collar detail */}
           <polygon
             points="25,40 32,49 39,40"
-            fill="#fffaf0"
-            stroke="#141210"
+            fill="#ffffff"
+            stroke="#111111"
             strokeWidth="2"
           />
 
@@ -369,7 +369,7 @@ function CreatorProfileAvatar({
             width="10"
             height="9"
             fill={skinColor}
-            stroke="#141210"
+            stroke="#111111"
             strokeWidth="2"
           />
 
@@ -379,7 +379,7 @@ function CreatorProfileAvatar({
               <path
                 d="M16 25 C16 8, 48 8, 48 25"
                 fill="none"
-                stroke="#141210"
+                stroke="#111111"
                 strokeWidth="3"
               />
               <rect
@@ -388,8 +388,8 @@ function CreatorProfileAvatar({
                 width="6"
                 height="11"
                 rx="2"
-                fill="#eadfcb"
-                stroke="#141210"
+                fill="#ffe27a"
+                stroke="#111111"
                 strokeWidth="2"
               />
               <rect
@@ -398,8 +398,8 @@ function CreatorProfileAvatar({
                 width="6"
                 height="11"
                 rx="2"
-                fill="#eadfcb"
-                stroke="#141210"
+                fill="#ffe27a"
+                stroke="#111111"
                 strokeWidth="2"
               />
             </>
@@ -411,7 +411,7 @@ function CreatorProfileAvatar({
             cy="24"
             r="12.5"
             fill={skinColor}
-            stroke="#141210"
+            stroke="#111111"
             strokeWidth="2.5"
           />
 
@@ -421,14 +421,14 @@ function CreatorProfileAvatar({
             <>
               <path
                 d="M19 20 C19 9, 45 9, 45 20 Z"
-                fill="#141210"
-                stroke="#141210"
+                fill="#111111"
+                stroke="#111111"
                 strokeWidth="1.5"
               />
               <path
                 d="M18 19 L50 19 L48 22 L18 22 Z"
-                fill="#c2500a"
-                stroke="#141210"
+                fill="#d9480f"
+                stroke="#111111"
                 strokeWidth="2"
               />
             </>
@@ -436,13 +436,13 @@ function CreatorProfileAvatar({
             /* Creator Messy / Spiky Hair */
             <path
               d="M18 22 C17 12, 25 8, 32 10 C39 8, 47 12, 46 22 C42 17, 36 16, 32 17 C27 16, 22 17, 18 22 Z"
-              fill="#141210"
+              fill="#111111"
             />
           ) : (
             /* Clean Modern Parted Hair */
             <path
               d="M19 22 C19 10, 45 10, 45 22 C41 16, 24 15, 19 22 Z"
-              fill="#141210"
+              fill="#111111"
             />
           )}
 
@@ -454,8 +454,8 @@ function CreatorProfileAvatar({
                 y="21.5"
                 width="7.5"
                 height="5.5"
-                fill="#fffaf0"
-                stroke="#141210"
+                fill="#ffffff"
+                stroke="#111111"
                 strokeWidth="2"
               />
               <rect
@@ -463,16 +463,16 @@ function CreatorProfileAvatar({
                 y="21.5"
                 width="7.5"
                 height="5.5"
-                fill="#fffaf0"
-                stroke="#141210"
+                fill="#ffffff"
+                stroke="#111111"
                 strokeWidth="2"
               />
-              <line x1="30" y1="24" x2="34" y2="24" stroke="#141210" strokeWidth="2" />
+              <line x1="30" y1="24" x2="34" y2="24" stroke="#111111" strokeWidth="2" />
             </g>
           ) : (
             <>
-              <circle cx="27.5" cy="24.5" r="1.7" fill="#141210" />
-              <circle cx="36.5" cy="24.5" r="1.7" fill="#141210" />
+              <circle cx="27.5" cy="24.5" r="1.7" fill="#111111" />
+              <circle cx="36.5" cy="24.5" r="1.7" fill="#111111" />
             </>
           )}
 
@@ -480,7 +480,7 @@ function CreatorProfileAvatar({
           <path
             d="M28 30.5 Q32 33.5 36 30.5"
             fill="none"
-            stroke="#141210"
+            stroke="#111111"
             strokeWidth="2"
             strokeLinecap="round"
           />
@@ -488,7 +488,7 @@ function CreatorProfileAvatar({
       </div>
 
       {/* Bottom Creator @Handle Strip */}
-      <span className="w-full text-center bg-[#141210] group-hover:bg-[#c2500a] text-white font-mono text-[9.5px] font-bold tracking-tight leading-tight py-1 px-1 truncate border-t-[3px] border-[#141210] transition-colors">
+      <span className="w-full text-center bg-[#111111] group-hover:bg-[#d9480f] text-white font-mono text-[9.5px] font-bold tracking-tight leading-tight py-1 px-1 truncate border-t-[3px] border-[#111111] transition-colors">
         @{cleanHandle}
       </span>
     </a>
@@ -501,7 +501,7 @@ export function PresetFinderWorkspace() {
   const initialTrendingEntries = useMemo(() => getTrendingByTopic('all', false), []);
 
   // Separate Beranda (Trending Realtime), Pencarian (Search), and Tersimpan (Saved)
-  const [activeView, setActiveView] = useState<'beranda' | 'search' | 'saved'>('beranda');
+  const [activeView, setActiveView] = useState<'beranda' | 'search' | 'saved'>('search');
 
   // Search & Filter state
   const [searchInput, setSearchInput] = useState('kicau mania');
@@ -861,10 +861,10 @@ export function PresetFinderWorkspace() {
     (activeView === 'search' && isLoading);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#f3ebdd] text-[#141210]">
+    <div className="min-h-screen flex flex-col bg-[#ece8ff] text-[#111111]">
       <MotionProvider />
       {/* Top Bar Contract: 3 Zones separated by gap-8 (Neobrutalist Crisp White & Black Header) */}
-      <header className="sticky top-0 z-30 flex items-center justify-between gap-4 sm:gap-8 px-4 sm:px-8 py-3 bg-[#fffaf0] border-b-[3px] border-[#141210]">
+      <header className="sticky top-0 z-30 flex items-center justify-between gap-4 sm:gap-8 px-4 sm:px-8 py-3 bg-[#ffffff] border-b-[3px] border-[#111111]">
         {/* Zone 1: Official Alight Motion Logo + Brand Name */}
         <a
           href="#top"
@@ -872,743 +872,45 @@ export function PresetFinderWorkspace() {
             e.preventDefault();
             setActiveView('beranda');
           }}
-          className="flex items-center gap-2.5 text-lg sm:text-xl font-extrabold uppercase tracking-tight text-[#141210] whitespace-nowrap shrink-0"
+          className="flex items-center gap-2.5 text-lg sm:text-xl font-extrabold uppercase tracking-tight text-[#111111] whitespace-nowrap shrink-0"
           style={{fontFamily: 'var(--font-display), sans-serif'}}
         >
           <Image
-            src="/assets/logo.svg"
+            src="/assets/logo.jpg"
             alt="PresetFinder logo"
             width={30}
             height={30}
-                        className="border-[3px] border-[#141210] shadow-[3px_3px_0px_#eadfcb] shrink-0"
+                        className="border-[3px] border-[#111111] shadow-[3px_3px_0px_#ffe27a] shrink-0"
           />
           <span>PresetFinder Studio</span>
         </a>
 
-        {/* Zone 2: 4 concise single-line text navigation links */}
-        <nav
-          aria-label="Navigasi Utama"
-          className="hidden md:flex items-center gap-6 text-xs sm:text-sm font-bold text-[#141210]/75"
-        >
-          <button
-            type="button"
-            onClick={() => setActiveView('beranda')}
-            className={`hover:text-[#141210] transition-colors whitespace-nowrap shrink-0 ${
-              activeView === 'beranda'
-                ? 'text-[#141210] underline underline-offset-8 decoration-4 decoration-[#c2500a] font-extrabold'
-                : ''
-            }`}
-          >
-            Beranda Trending ({trendingEntries.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveView('search')}
-            className={`hover:text-[#141210] transition-colors whitespace-nowrap shrink-0 ${
-              activeView === 'search'
-                ? 'text-[#141210] underline underline-offset-8 decoration-4 decoration-[#c2500a] font-extrabold'
-                : ''
-            }`}
-          >
-            Pencarian Sound ({entries.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveView('saved')}
-            className={`hover:text-[#141210] transition-colors whitespace-nowrap shrink-0 ${
-              activeView === 'saved'
-                ? 'text-[#141210] underline underline-offset-8 decoration-4 decoration-[#c2500a] font-extrabold'
-                : ''
-            }`}
-          >
-            Tersimpan ({savedEntries.length})
-          </button>
-          <a
-            href="#filter-rules"
-            className="hover:text-[#141210] transition-colors whitespace-nowrap shrink-0"
-          >
-            Dokumentasi XML
-          </a>
-        </nav>
-
-        {/* Zone 3: Quick Search Jump (Split Neobrutalist Button) */}
-        <div className="flex items-center shrink-0">
-          <button
-            type="button"
-            onClick={() =>
-              setActiveView(activeView === 'search' ? 'beranda' : 'search')
-            }
-            className="inline-flex items-stretch border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#eadfcb] hover:bg-[#dccfb3] text-[#141210] transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap shrink-0"
-          >
-            <span
-              className="px-3 py-1.5 text-xs sm:text-sm font-extrabold uppercase tracking-normal flex items-center gap-1.5"
-              style={{fontFamily: 'var(--font-display), sans-serif'}}
-            >
-              {activeView === 'search' ? (
-                <>
-                  <Flame className="w-3.5 h-3.5 text-[#c2500a] fill-[#c2500a]" />
-                  <span>Ke Beranda Tren</span>
-                </>
-              ) : (
-                <>
-                  <Search className="w-3.5 h-3.5" />
-                  <span>Cari Sound VT</span>
-                </>
-              )}
-            </span>
-            <span className="px-2 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
-              <ArrowRight className="w-3.5 h-3.5" />
-            </span>
-          </button>
-        </div>
       </header>
 
       {/* Main Content Container */}
       <main
         id="top"
-        className="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7 space-y-5"
+        className="flex-1 w-full max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7 space-y-5"
       >
-        {/* Neobrutalist Tab Switcher Bar */}
-        <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-1.5">
-          <div
-            role="tablist"
-            aria-label="Pilih Halaman Utama"
-            className="grid grid-cols-3 gap-1.5"
-          >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeView === 'beranda'}
-              onClick={() => setActiveView('beranda')}
-              className={`flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-extrabold uppercase tracking-normal border-[3px] transition-colors whitespace-nowrap ${
-                activeView === 'beranda'
-                  ? 'bg-[#eadfcb] text-[#141210] border-[#141210] shadow-[3px_3px_0px_#141210]'
-                  : 'bg-[#f3ebdd] text-[#141210]/75 border-transparent hover:border-[#141210] hover:text-[#141210]'
-              }`}
-              style={{fontFamily: 'var(--font-display), sans-serif'}}
-            >
-              <Flame className="w-4 h-4 shrink-0 text-[#c2500a] fill-[#c2500a]" />
-              <span className="sm:hidden">Beranda</span>
-              <span className="hidden sm:inline">Beranda Trending</span>
-            </button>
-
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeView === 'search'}
-              onClick={() => setActiveView('search')}
-              className={`flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-extrabold uppercase tracking-normal border-[3px] transition-colors whitespace-nowrap ${
-                activeView === 'search'
-                  ? 'bg-[#c2500a] text-white border-[#141210] shadow-[3px_3px_0px_#141210]'
-                  : 'bg-[#f3ebdd] text-[#141210]/75 border-transparent hover:border-[#141210] hover:text-[#141210]'
-              }`}
-              style={{fontFamily: 'var(--font-display), sans-serif'}}
-            >
-              <Search className="w-4 h-4 shrink-0" />
-              <span className="sm:hidden">Pencarian</span>
-              <span className="hidden sm:inline">Pencarian Sound</span>
-            </button>
-
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeView === 'saved'}
-              onClick={() => setActiveView('saved')}
-              className={`flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-extrabold uppercase tracking-normal border-[3px] transition-colors whitespace-nowrap ${
-                activeView === 'saved'
-                  ? 'bg-[#141210] text-[#eadfcb] border-[#141210] shadow-[3px_3px_0px_#c2500a]'
-                  : 'bg-[#f3ebdd] text-[#141210]/75 border-transparent hover:border-[#141210] hover:text-[#141210]'
-              }`}
-              style={{fontFamily: 'var(--font-display), sans-serif'}}
-            >
-              <Bookmark className="w-4 h-4 shrink-0" />
-              <span>Tersimpan ({savedEntries.length})</span>
-            </button>
-          </div>
-        </div>
-
-        {/* Centered Developer Credit & Official Channel Strip */}
-        <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-3 py-1.5 text-center text-xs font-medium text-[#141210]/80">
-          <span>
-            Developer:{' '}
-            <strong className="font-extrabold text-[#141210] tracking-tight">
-              SANN404 FORUM GROUP
-            </strong>
-          </span>
-          <span aria-hidden="true" className="text-[#141210]">
-            ·
-          </span>
-          <a
-            href="https://whatsapp.com/channel/0029Vb6ukqnHQbS4mKP0j80L"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-bold text-[#c2500a] underline decoration-2 underline-offset-2 hover:bg-[#eadfcb] hover:text-[#141210] px-1 transition-colors"
-          >
-            <span>Saluran Resmi WhatsApp</span>
-            <ExternalLink className="w-3 h-3" />
-          </a>
-        </div>
-
         {/* Neobrutalist 2-Column Layout: Left Sidebar + Right Main Repository Results */}
-        <div className="grid grid-cols-1 lg:grid-cols-[285px_1fr] gap-6 items-start">
+        <div className="max-w-3xl mx-auto">
           {/* LEFT SIDEBAR */}
-          <aside className="space-y-5 lg:sticky lg:top-16">
-            {/* Top Sidebar Card: Official Alight Motion Identity with Circular Vector Emblem (like Screen 3 in IMG_1220.jpeg) */}
-            <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-4 space-y-3 relative overflow-hidden">
-              {/* Top-Right Halftone Dot Grid */}
-              <div
-                aria-hidden="true"
-                className="absolute top-3 right-3 w-7 h-7 opacity-80"
-                style={{
-                  backgroundImage: 'radial-gradient(#141210 1.25px, transparent 1.25px)',
-                  backgroundSize: '4.5px 4.5px',
-                }}
-              />
-
-              <div className="flex items-center gap-3 pr-8">
-                <div className="relative w-12 h-12 rounded-full border-[3px] border-[#141210] bg-[#eadfcb] flex items-center justify-center shrink-0 shadow-[3px_3px_0px_#141210]">
-                  <Image
-                    src="/assets/logo.svg"
-                    alt="PresetFinder logo"
-                    width={34}
-                    height={34}
-                                        className="rounded-full border border-[#141210]"
-                  />
-                </div>
-                <div className="min-w-0">
-                  <h2
-                    className="text-base font-extrabold uppercase tracking-tight text-[#141210] truncate"
-                    style={{fontFamily: 'var(--font-display), sans-serif'}}
-                  >
-                    Alight Motion Hub
-                  </h2>
-                  <p className="text-xs font-bold text-[#c2500a] truncate">
-                    Preset &amp; Sound VT Index
-                  </p>
-                </div>
-              </div>
-
-              <p className="text-xs text-[#141210]/80 font-medium leading-relaxed border-t-[3px] border-dashed border-[#141210]/25 pt-2.5">
-                Indeks repositori link preset{' '}
-                <strong className="bg-[#eadfcb] px-1 border border-[#141210] text-[#141210]">
-                  5MB
-                </strong>
-                ,{' '}
-                <strong className="bg-[#f3ebdd] px-1 border border-[#141210] text-[#141210]">
-                  XML Drive
-                </strong>
-                , dan{' '}
-                <strong className="bg-[#f3ebdd] px-1 border border-[#141210] text-[#141210]">
-                  Sound
-                </strong>{' '}
-                dari kreator VT TikTok &amp; YouTube.
-              </p>
-            </div>
-
-            {/* Category Filter Card (Styled like "SELECT YOUR RIDE" Stack in IMG_1220.jpeg: active card turns Yellow #eadfcb with black check circle) */}
-            <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-4 space-y-3">
-              <div className="flex items-center justify-between border-b-[3px] border-[#141210] pb-2">
-                <h3
-                  className="text-sm font-extrabold uppercase tracking-normal text-[#141210] flex items-center gap-1.5"
-                  style={{fontFamily: 'var(--font-display), sans-serif'}}
-                >
-                  <Layers className="w-4 h-4 text-[#c2500a]" />
-                  <span data-words><Words text="Filter Kategori Preset" /></span>
-                </h3>
-                {categoryFilter !== 'all' && (
-                  <button
-                    type="button"
-                    onClick={() => setCategoryFilter('all')}
-                    className="px-2 py-0.5 text-[11px] font-bold bg-[#f3ebdd] border border-[#141210] text-[#141210] hover:bg-[#eadfcb]"
-                  >
-                    Reset
-                  </button>
-                )}
-              </div>
-
-              <div
-                role="group"
-                aria-label="Filter Kategori Preset"
-                className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-2"
-              >
-                {PRESET_CATEGORIES.map((cat) => {
-                  const isSelected = categoryFilter === cat.id;
-                  const count = categoryCounts[cat.id] ?? 0;
-                  return (
-                    <button
-                      key={cat.id}
-                      type="button"
-                      onClick={() => handleSelectSidebarCategory(cat.id)}
-                      className={`flex items-center justify-between gap-2 px-3 py-2.5 text-xs border-[3px] border-[#141210] transition-all text-left ${
-                        isSelected
-                          ? 'bg-[#eadfcb] text-[#141210] font-extrabold shadow-[4px_4px_0px_#141210]'
-                          : 'bg-[#fffaf0] text-[#141210] font-semibold hover:bg-[#f3ebdd]'
-                      }`}
-                    >
-                      <span className="flex items-center gap-2 min-w-0 truncate">
-                        <span
-                          className="w-3 h-3 border border-[#141210] shrink-0"
-                          style={{backgroundColor: cat.dotColor}}
-                        />
-                        <span
-                          className="truncate uppercase tracking-wide text-xs sm:text-sm"
-                          style={{fontFamily: 'var(--font-display), sans-serif'}}
-                        >
-                          {cat.label}
-                        </span>
-                      </span>
-
-                      <span className="flex items-center gap-1.5 shrink-0">
-                        <span className="font-mono text-xs font-bold px-1.5 py-0.5 bg-[#fffaf0] border border-[#141210] text-[#141210] tabular-nums">
-                          {count}
-                        </span>
-                        {/* Radio / Check circle exactly like IMG_1220.jpeg */}
-                        <span
-                          className={`w-4 h-4 rounded-full border-[3px] border-[#141210] flex items-center justify-center ${
-                            isSelected ? 'bg-[#141210] text-white' : 'bg-[#fffaf0]'
-                          }`}
-                          aria-hidden="true"
-                        >
-                          {isSelected && <Check className="w-2.5 h-2.5 stroke-[3]" />}
-                        </span>
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            {/* Platform & Link Type Filters inside Sidebar */}
-            <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-4 space-y-3.5">
-              <div className="space-y-1.5">
-                <span
-                  className="text-xs font-extrabold uppercase tracking-normal text-[#141210] block"
-                  style={{fontFamily: 'var(--font-display), sans-serif'}}
-                >
-                  Platform Sumber VT
-                </span>
-                <div
-                  role="group"
-                  aria-label="Filter Platform"
-                  className="grid grid-cols-3 gap-1.5"
-                >
-                  <button
-                    type="button"
-                    onClick={() => setPlatformFilter('all')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      platformFilter === 'all'
-                        ? 'bg-[#141210] text-[#eadfcb]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
-                    }`}
-                  >
-                    Semua
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setPlatformFilter('tiktok')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      platformFilter === 'tiktok'
-                        ? 'bg-[#141210] text-[#eadfcb]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
-                    }`}
-                  >
-                    TikTok
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setPlatformFilter('youtube')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      platformFilter === 'youtube'
-                        ? 'bg-[#141210] text-[#eadfcb]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
-                    }`}
-                  >
-                    YouTube
-                  </button>
-                </div>
-              </div>
-
-              <div className="space-y-1.5">
-                <span
-                  className="text-xs font-extrabold uppercase tracking-normal text-[#141210] block"
-                  style={{fontFamily: 'var(--font-display), sans-serif'}}
-                >
-                  Jenis File Preset
-                </span>
-                <div
-                  role="group"
-                  aria-label="Filter Jenis Link"
-                  className="grid grid-cols-2 gap-1.5"
-                >
-                  <button
-                    type="button"
-                    onClick={() => setLinkTypeFilter('all')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      linkTypeFilter === 'all'
-                        ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]/50'
-                    }`}
-                  >
-                    Semua Link
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setLinkTypeFilter('am_5mb')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      linkTypeFilter === 'am_5mb'
-                        ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]/50'
-                    }`}
-                  >
-                    Prst 5MB
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setLinkTypeFilter('xml_drive')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      linkTypeFilter === 'xml_drive'
-                        ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]/50'
-                    }`}
-                  >
-                    Prst XML
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setLinkTypeFilter('sound_audio')}
-                    className={`px-2 py-1.5 text-xs font-bold border-[3px] border-[#141210] transition-colors text-center ${
-                      linkTypeFilter === 'sound_audio'
-                        ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                        : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]/50'
-                    }`}
-                  >
-                    Sound Audio
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            {/* Manual Comment Extractor Card with Neobrutalist Split CTA */}
-            <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-4 space-y-3">
-              <div className="flex items-center justify-between">
-                <h3 data-words
-                  className="text-sm font-extrabold uppercase tracking-normal text-[#141210]"
-                  style={{fontFamily: 'var(--font-display), sans-serif'}}
-                >
-<Words text={"Ekstraktor Komentar Manual"} />
-</h3>
-                <span className="w-3 h-3 bg-[#c2500a] border border-[#141210]" />
-              </div>
-              <p className="text-xs text-[#141210]/80 font-medium leading-relaxed">
-                Punya teks komentar atau deskripsi VT sendiri? Tempel dan saring otomatis link 5MB,
-                XML, &amp; Sound.
-              </p>
-              <button
-                type="button"
-                onClick={() => setIsExtractorOpen(true)}
-                className="w-full inline-flex items-stretch justify-between border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#eadfcb] hover:bg-[#dccfb3] text-[#141210] transition-transform active:translate-x-0.5 active:translate-y-0.5"
-              >
-                <span
-                  className="px-3 py-2 text-xs font-extrabold uppercase tracking-normal flex items-center gap-1.5"
-                  style={{fontFamily: 'var(--font-display), sans-serif'}}
-                >
-                  <Plus className="w-4 h-4" />
-                  <span>Filter Komentar Manual</span>
-                </span>
-                <span className="px-2.5 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </span>
-              </button>
-            </div>
-          </aside>
-
           {/* RIGHT MAIN COLUMN */}
           <div className="space-y-5 min-w-0">
-            {/* VIEW 1: BERANDA TRENDING REALTIME HEADER (Matches "SELECT YOUR RIDE" Hero in IMG_1220.jpeg) */}
-            {activeView === 'beranda' && (
-              <section className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[7px_7px_0px_#141210] p-5 sm:p-6 space-y-4 relative overflow-hidden">
-                {/* Top-right Halftone Dot Matrix Pattern from IMG_1220.jpeg */}
-                <div
-                  aria-hidden="true"
-                  className="hidden sm:block absolute top-4 right-4 w-11 h-11 opacity-85"
-                  style={{
-                    backgroundImage: 'radial-gradient(#141210 1.5px, transparent 1.5px)',
-                    backgroundSize: '6px 6px',
-                  }}
-                />
-
-                <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-5">
-                  <div className="space-y-2 max-w-xl">
-                    <div className="flex flex-wrap items-center gap-2 text-xs">
-                      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#c2500a] text-white border border-[#141210] font-extrabold uppercase tracking-normal">
-                        <Radio className="w-3.5 h-3.5" />
-                        <span>LIVE TRENDING REPOSITORIES</span>
-                      </span>
-                      <span className="text-[#141210]/75 font-mono font-bold tabular-nums">
-                        Update terakhir:{' '}
-                        <strong className="text-[#141210] underline decoration-[#c2500a] decoration-2">
-                          {lastTrendingSync}
-                        </strong>
-                      </span>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <h1 data-words
-                        className="text-2xl sm:text-4xl font-extrabold uppercase text-[#141210] tracking-tight leading-[1.05]"
-                        style={{
-                          fontFamily: 'var(--font-display), sans-serif',
-                          textWrap: 'balance',
-                        }}
-                      >
-<Words text={"Beranda Preset Trending Realtime dengan Like Terbanyak"} />
-</h1>
-                      {/* Signature Diagonal Yellow & Black Touching Squares from IMG_1220.jpeg */}
-                      <div className="relative w-8 h-8 shrink-0 mt-1 hidden sm:block" aria-hidden="true">
-                        <span className="absolute top-0 left-0 w-4 h-4 bg-[#eadfcb] border border-[#141210]" />
-                        <span className="absolute bottom-0 right-0 w-4 h-4 bg-[#141210]" />
-                      </div>
-                    </div>
-
-                    <p className="text-xs sm:text-sm text-[#141210]/80 font-medium leading-relaxed">
-                      Daftar repositori VT preset Alight Motion yang sedang viral di TikTok &amp;
-                      YouTube saat ini, diurutkan otomatis berdasarkan jumlah{' '}
-                      <strong className="font-extrabold text-[#141210] bg-[#eadfcb]/50 px-1">
-                        Like terbanyak
-                      </strong>
-                      .
-                    </p>
-
-                    <div className="flex flex-wrap items-center gap-2.5 pt-1">
-                      <button
-                        type="button"
-                        onClick={() => fetchTrendingRealtime(trendingCategory, true)}
-                        disabled={isTrendingLoading}
-                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs font-extrabold uppercase tracking-normal text-[#141210] bg-[#fffaf0] hover:bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] disabled:opacity-60 transition-colors whitespace-nowrap"
-                        style={{fontFamily: 'var(--font-display), sans-serif'}}
-                      >
-                        <RefreshCw
-                          className={`w-3.5 h-3.5 ${
-                            isTrendingLoading ? 'animate-spin text-[#c2500a]' : ''
-                          }`}
-                        />
-                        <span>{isTrendingLoading ? 'Menyinkronkan...' : 'Perbarui Tren'}</span>
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => setActiveView('search')}
-                        className="inline-flex items-stretch border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#eadfcb] hover:bg-[#dccfb3] text-[#141210] transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap"
-                      >
-                        <span
-                          className="px-3.5 py-2 text-xs font-extrabold uppercase tracking-normal flex items-center gap-1.5"
-                          style={{fontFamily: 'var(--font-display), sans-serif'}}
-                        >
-                          <Search className="w-3.5 h-3.5" />
-                          <span>Cari Sound Spesifik</span>
-                        </span>
-                        <span className="px-2.5 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
-                          <ArrowRight className="w-3.5 h-3.5" />
-                        </span>
-                      </button>
-                    </div>
-                  </div>
-
-                  {/* Neobrutalist Yellow/Black Cruiser Illustration */}
-                  <div className="flex justify-center xl:justify-end xl:pr-6">
-                    <NeobrutalistHeroIllustration />
-                  </div>
-                </div>
-
-                {/* Trending Topics Bar */}
-                <div className="flex flex-wrap items-center justify-between gap-3 pt-3.5 border-t-[3px] border-[#141210]">
-                  <div className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0 w-full sm:w-auto">
-                    <span
-                      className="text-xs font-extrabold uppercase tracking-normal text-[#141210] whitespace-nowrap shrink-0 mr-1"
-                      style={{fontFamily: 'var(--font-display), sans-serif'}}
-                    >
-                      Topik Tren:
-                    </span>
-                    {TRENDING_CATEGORIES.map((cat) => (
-                      <button
-                        key={cat.id}
-                        type="button"
-                        onClick={() => handleSelectTrendingCategory(cat.id)}
-                        className={`px-3 py-1 text-xs font-bold border-[3px] border-[#141210] transition-colors whitespace-nowrap shrink-0 ${
-                          trendingCategory === cat.id
-                            ? 'bg-[#141210] text-[#eadfcb] shadow-[3px_3px_0px_#c2500a]'
-                            : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
-                        }`}
-                      >
-                        #{cat.label.toLowerCase().replace(/\s+/g, '-')}
-                      </button>
-                    ))}
-                  </div>
-
-                  <label className="inline-flex items-center gap-2 text-xs font-bold text-[#141210] cursor-pointer select-none">
-                    <input
-                      type="checkbox"
-                      checked={isAutoRealtime}
-                      onChange={(e) => setIsAutoRealtime(e.target.checked)}
-                      className="w-4 h-4 accent-[#141210] border-[3px] border-[#141210]"
-                    />
-                    <span>Auto-Update Realtime (45 dtk)</span>
-                  </label>
-                </div>
-              </section>
-            )}
-
-            {/* VIEW 2: PENCARIAN SOUND HEADER */}
-            {activeView === 'search' && (
-              <section className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[7px_7px_0px_#141210] p-5 sm:p-6 space-y-4 relative overflow-hidden">
-                <div
-                  aria-hidden="true"
-                  className="hidden sm:block absolute top-4 right-4 w-11 h-11 opacity-85"
-                  style={{
-                    backgroundImage: 'radial-gradient(#141210 1.5px, transparent 1.5px)',
-                    backgroundSize: '6px 6px',
-                  }}
-                />
-
-                <div className="space-y-1.5 max-w-2xl">
-                  <div className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#eadfcb] border border-[#141210] text-xs text-[#141210] font-mono font-bold">
-                    <Sparkles className="w-3.5 h-3.5" />
-                    <span>PRESET REPOSITORY SEARCH · TANPA BATAS HASIL</span>
-                  </div>
-                  <h1 data-words
-                    className="text-2xl sm:text-4xl font-extrabold uppercase text-[#141210] tracking-tight leading-[1.05]"
-                    style={{
-                      fontFamily: 'var(--font-display), sans-serif',
-                      textWrap: 'balance',
-                    }}
-                  >
-<Words text={"Cari Nama Sound & Filter Kategori Preset Alight Motion"} />
-</h1>
-                  <p className="text-xs sm:text-sm text-[#141210]/80 font-medium leading-relaxed">
-                    Ketik nama sound seperti{' '}
-                    <strong className="text-[#141210] bg-[#eadfcb]/60 px-1">“kicau mania”</strong>{' '}
-                    lalu pilih kategori{' '}
-                    <span className="font-bold underline decoration-[#c2500a]">JJ Presets</span>,{' '}
-                    <span className="font-bold underline decoration-[#c2500a]">Cinematic</span>,
-                    atau{' '}
-                    <span className="font-bold underline decoration-[#141210]">Color Grading</span>{' '}
-                    untuk menyaring seluruh link preset secara instan.
-                  </p>
-                </div>
-
-                {/* Search Input Form */}
-                <form onSubmit={handleSearchSubmit} className="space-y-3">
-                  <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-                    <div className="relative flex-1">
-                      <label htmlFor="sound-search-input" className="sr-only">
-                        Cari nama sound atau VT preset
-                      </label>
-                      <Search className="w-4 h-4 text-[#141210] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-                      <input
-                        id="sound-search-input"
-                        type="text"
-                        value={searchInput}
-                        onChange={(e) => setSearchInput(e.target.value)}
-                        placeholder="Cari repositori sound preset (contoh: kicau mania)..."
-                        className="w-full pl-10 pr-9 py-2.5 text-sm font-bold bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] text-[#141210] placeholder:text-[#141210]/50 focus:outline-none focus:bg-[#fffaf0]"
-                      />
-                      {searchInput && (
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setSearchInput('');
-                            executeSearch('');
-                          }}
-                          aria-label="Bersihkan kata kunci pencarian"
-                          className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#141210] hover:bg-[#eadfcb]"
-                        >
-                          <X className="w-4 h-4" />
-                        </button>
-                      )}
-                    </div>
-
-                    <button
-                      type="submit"
-                      disabled={isLoading}
-                      className="flex items-stretch justify-between border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#c2500a] hover:bg-[#9a3e05] disabled:opacity-60 text-white transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap shrink-0 h-[42px]"
-                    >
-                      <span
-                        className="flex-1 px-4 text-sm font-extrabold uppercase tracking-normal flex items-center justify-center gap-2"
-                        style={{fontFamily: 'var(--font-display), sans-serif'}}
-                      >
-                        {isLoading ? (
-                          <>
-                            <RefreshCw className="w-4 h-4 animate-spin" />
-                            <span>Memindai VT...</span>
-                          </>
-                        ) : (
-                          <span>Cari Semua Preset</span>
-                        )}
-                      </span>
-                      <span className="w-10 shrink-0 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
-                        <ArrowRight className="w-4 h-4" />
-                      </span>
-                    </button>
-                  </div>
-
-                  {/* Recommended Sound Topics */}
-                  <div className="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs pt-1">
-                    <span
-                      className="text-[#141210] font-extrabold uppercase tracking-normal whitespace-nowrap shrink-0 mr-1"
-                      style={{fontFamily: 'var(--font-display), sans-serif'}}
-                    >
-                      Rekomendasi Topik:
-                    </span>
-                    {POPULAR_SOUND_SUGGESTIONS.map((sound) => (
-                      <button
-                        key={sound}
-                        type="button"
-                        onClick={() => {
-                          setSearchInput(sound);
-                          executeSearch(sound);
-                        }}
-                        className={`px-2.5 py-1 border-[3px] border-[#141210] font-mono text-[11px] font-bold transition-colors whitespace-nowrap shrink-0 ${
-                          activeQuery.toLowerCase() === sound.toLowerCase() &&
-                          activeView === 'search'
-                            ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                            : 'bg-[#f3ebdd] text-[#141210] hover:bg-[#eadfcb]'
-                        }`}
-                      >
-                        #{sound.replace(/\s+/g, '-')}
-                      </button>
-                    ))}
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSearchInput('');
-                        executeSearch('');
-                      }}
-                      className={`px-2.5 py-1 border-[3px] border-[#141210] font-mono text-[11px] font-bold transition-colors whitespace-nowrap shrink-0 ${
-                        activeQuery === '' && activeView === 'search'
-                          ? 'bg-[#eadfcb] text-[#141210] shadow-[3px_3px_0px_#141210]'
-                          : 'bg-[#fffaf0] text-[#141210] hover:bg-[#eadfcb]'
-                      }`}
-                    >
-                      #semua-sound ({entries.length})
-                    </button>
-                  </div>
-                </form>
-              </section>
-            )}
-
             {/* FITUR BARU: CARI & FILTER BERDASARKAN LINK VT TIKTOK (Visible on Beranda & Pencarian) */}
             {activeView !== 'saved' && (
               <section
                 aria-label="Cari Berdasarkan Link VT TikTok"
-                className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[6px_6px_0px_#141210] p-4 sm:p-5 space-y-3.5 relative overflow-hidden"
+                className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[6px_6px_0px_#111111] p-4 sm:p-5 space-y-3.5 relative overflow-hidden"
               >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-[3px] border-[#141210] pb-2.5">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-[3px] border-[#111111] pb-2.5">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#141210] text-[#eadfcb] border border-[#141210] text-[11px] font-mono font-extrabold uppercase tracking-normal">
+                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#111111] text-[#ffe27a] border border-[#111111] text-[11px] font-mono font-extrabold uppercase tracking-normal">
                       <Link2 className="w-3.5 h-3.5" />
                       <span>FITUR SCAN LINK VT TIKTOK</span>
                     </span>
                     <h2 data-words
-                      className="text-base sm:text-xl font-extrabold uppercase tracking-tight text-[#141210]"
+                      className="text-base sm:text-xl font-extrabold uppercase tracking-tight text-[#111111]"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
 <Words text={"Cari Preset Berdasarkan Link VT TikTok"} />
@@ -1619,7 +921,7 @@ export function PresetFinderWorkspace() {
                     <button
                       type="button"
                       onClick={handleClearVtLinkScan}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[#f3ebdd] hover:bg-[#eadfcb] text-[#141210] border-[3px] border-[#141210] self-start sm:self-auto"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[#ece8ff] hover:bg-[#ffe27a] text-[#111111] border-[3px] border-[#111111] self-start sm:self-auto"
                     >
                       <X className="w-3.5 h-3.5" />
                       <span>Reset Scan VT</span>
@@ -1627,13 +929,13 @@ export function PresetFinderWorkspace() {
                   )}
                 </div>
 
-                <p className="text-xs text-[#141210]/80 font-medium leading-relaxed">
+                <p className="text-xs text-[#111111]/80 font-medium leading-relaxed">
                   Masukkan link VT TikTok (contoh:{' '}
-                  <span className="font-mono font-bold text-[#141210] bg-[#f3ebdd] px-1 border border-[#141210]/30">
+                  <span className="font-mono font-bold text-[#111111] bg-[#ece8ff] px-1 border border-[#111111]/30">
                     https://www.tiktok.com/@user/video/...
                   </span>{' '}
                   atau{' '}
-                  <span className="font-mono font-bold text-[#141210] bg-[#f3ebdd] px-1 border border-[#141210]/30">
+                  <span className="font-mono font-bold text-[#111111] bg-[#ece8ff] px-1 border border-[#111111]/30">
                     https://vt.tiktok.com/...
                   </span>
                   ). Sistem otomatis memindai &amp; memfilter seluruh link preset (5MB, XML Drive,
@@ -1646,21 +948,21 @@ export function PresetFinderWorkspace() {
                       <label htmlFor="tiktok-vt-url-input" className="sr-only">
                         Masukkan Link VT TikTok
                       </label>
-                      <Link2 className="w-4 h-4 text-[#141210] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                      <Link2 className="w-4 h-4 text-[#111111] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                       <input
                         id="tiktok-vt-url-input"
                         type="text"
                         value={vtLinkInput}
                         onChange={(e) => setVtLinkInput(e.target.value)}
                         placeholder="Tempel link VT TikTok di sini (contoh: https://www.tiktok.com/@vkriedtz2/video/7696828668445756692)..."
-                        className="w-full pl-10 pr-9 py-2.5 text-xs sm:text-sm font-mono font-bold bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] text-[#141210] placeholder:text-[#141210]/50 focus:outline-none focus:bg-[#fffaf0]"
+                        className="w-full pl-10 pr-9 py-2.5 text-xs sm:text-sm font-mono font-bold bg-[#ece8ff] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] text-[#111111] placeholder:text-[#111111]/50 focus:outline-none focus:bg-[#ffffff]"
                       />
                       {vtLinkInput && (
                         <button
                           type="button"
                           onClick={handleClearVtLinkScan}
                           aria-label="Hapus link VT TikTok"
-                          className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#141210] hover:bg-[#eadfcb]"
+                          className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#111111] hover:bg-[#ffe27a]"
                         >
                           <X className="w-4 h-4" />
                         </button>
@@ -1670,7 +972,7 @@ export function PresetFinderWorkspace() {
                     <button
                       type="submit"
                       disabled={isLoading || !vtLinkInput.trim()}
-                      className="flex items-stretch justify-between border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#eadfcb] hover:bg-[#dccfb3] disabled:opacity-60 text-[#141210] transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap shrink-0 h-[42px]"
+                      className="flex items-stretch justify-between border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] bg-[#ffe27a] hover:bg-[#ffd23f] disabled:opacity-60 text-[#111111] transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap shrink-0 h-[42px]"
                     >
                       <span
                         className="flex-1 px-4 text-xs sm:text-sm font-extrabold uppercase tracking-normal flex items-center justify-center gap-1.5"
@@ -1679,7 +981,7 @@ export function PresetFinderWorkspace() {
                         <Search className="w-3.5 h-3.5 shrink-0" />
                         <span>Scan Link VT TikTok</span>
                       </span>
-                      <span className="w-9 shrink-0 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
+                      <span className="w-9 shrink-0 bg-[#111111] text-white flex items-center justify-center border-l-[3px] border-[#111111]">
                         <ArrowRight className="w-4 h-4" />
                       </span>
                     </button>
@@ -1688,7 +990,7 @@ export function PresetFinderWorkspace() {
                   {/* Quick Test VT Link Buttons (Positive & Negative Examples) */}
                   <div className="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
                     <span
-                      className="text-[#141210] font-extrabold uppercase tracking-normal whitespace-nowrap shrink-0 mr-1"
+                      className="text-[#111111] font-extrabold uppercase tracking-normal whitespace-nowrap shrink-0 mr-1"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
                       Uji Cepat Link VT:
@@ -1700,7 +1002,7 @@ export function PresetFinderWorkspace() {
                           'https://www.tiktok.com/@vkriedtz2/video/7696828668445756692'
                         )
                       }
-                      className="px-2.5 py-1 border-[3px] border-[#141210] bg-[#f3ebdd] hover:bg-[#eadfcb] text-[#141210] font-mono text-[11px] font-bold transition-colors whitespace-nowrap"
+                      className="px-2.5 py-1 border-[3px] border-[#111111] bg-[#ece8ff] hover:bg-[#ffe27a] text-[#111111] font-mono text-[11px] font-bold transition-colors whitespace-nowrap"
                     >
                       VT Ada Preset (@vkriedtz2)
                     </button>
@@ -1711,7 +1013,7 @@ export function PresetFinderWorkspace() {
                           'https://www.tiktok.com/@wyxzwangyy/video/7696828668445756692'
                         )
                       }
-                      className="px-2.5 py-1 border-[3px] border-[#141210] bg-[#f3ebdd] hover:bg-[#eadfcb] text-[#141210] font-mono text-[11px] font-bold transition-colors whitespace-nowrap"
+                      className="px-2.5 py-1 border-[3px] border-[#111111] bg-[#ece8ff] hover:bg-[#ffe27a] text-[#111111] font-mono text-[11px] font-bold transition-colors whitespace-nowrap"
                     >
                       VT Multi-Preset (@wyxzwangyy)
                     </button>
@@ -1722,7 +1024,7 @@ export function PresetFinderWorkspace() {
                           'https://www.tiktok.com/@dailyvlog_random/video/7106594312292453675'
                         )
                       }
-                      className="px-2.5 py-1 border-[3px] border-[#141210] bg-[#fffaf0] hover:bg-[#c2500a] hover:text-white text-[#141210] font-mono text-[11px] font-bold transition-colors whitespace-nowrap"
+                      className="px-2.5 py-1 border-[3px] border-[#111111] bg-[#ffffff] hover:bg-[#d9480f] hover:text-white text-[#111111] font-mono text-[11px] font-bold transition-colors whitespace-nowrap"
                     >
                       VT Tanpa Preset (Tes Feedback Kosong)
                     </button>
@@ -1734,25 +1036,25 @@ export function PresetFinderWorkspace() {
                   (vtInspectionResult.hasPresetLinks ? (
                     <div
                       data-testid="vt-preset-found-banner"
-                      className="p-3.5 bg-[#eadfcb] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                      className="p-3.5 bg-[#ffe27a] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                     >
                       <div className="flex items-start gap-2.5">
-                        <CheckCircle2 className="w-5 h-5 text-[#141210] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-5 h-5 text-[#111111] shrink-0 mt-0.5" />
                         <div className="space-y-0.5 text-xs">
                           <p
-                            className="font-extrabold uppercase tracking-normal text-sm text-[#141210]"
+                            className="font-extrabold uppercase tracking-normal text-sm text-[#111111]"
                             style={{fontFamily: 'var(--font-display), sans-serif'}}
                           >
                             Link Preset Ditemukan pada VT TikTok (
                             {vtInspectionResult.vtMeta.creatorHandle})
                           </p>
-                          <p className="font-semibold text-[#141210]/90">
+                          <p className="font-semibold text-[#111111]/90">
                             {vtInspectionResult.feedbackMessage} Gunakan filter Kategori &amp; Jenis
                             File di samping untuk menyaring hasil.
                           </p>
                         </div>
                       </div>
-                      <span className="px-2.5 py-1 bg-[#141210] text-white font-mono text-xs font-bold whitespace-nowrap self-start sm:self-center">
+                      <span className="px-2.5 py-1 bg-[#111111] text-white font-mono text-xs font-bold whitespace-nowrap self-start sm:self-center">
                         {totalFilteredLinks} Link Aktif
                       </span>
                     </div>
@@ -1760,10 +1062,10 @@ export function PresetFinderWorkspace() {
                     <div
                       role="status"
                       data-testid="vt-no-preset-inline-banner"
-                      className="p-3.5 bg-[#c2500a] text-white border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                      className="p-3.5 bg-[#d9480f] text-white border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                     >
                       <div className="flex items-start gap-2.5">
-                        <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5 fill-white text-[#c2500a]" />
+                        <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5 fill-white text-[#d9480f]" />
                         <div className="space-y-0.5 text-xs">
                           <p
                             className="font-extrabold uppercase tracking-normal text-sm text-white"
@@ -1776,7 +1078,7 @@ export function PresetFinderWorkspace() {
                           </p>
                         </div>
                       </div>
-                      <span className="px-2.5 py-1 bg-[#141210] text-[#eadfcb] font-mono text-xs font-bold whitespace-nowrap self-start sm:self-center">
+                      <span className="px-2.5 py-1 bg-[#111111] text-[#ffe27a] font-mono text-xs font-bold whitespace-nowrap self-start sm:self-center">
                         0 Link Preset
                       </span>
                     </div>
@@ -1784,21 +1086,22 @@ export function PresetFinderWorkspace() {
               </section>
             )}
 
+            {vtInspectionResult && (<>
             {/* Result Count & Sort Header Bar */}
-            <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
-              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[#141210]">
-                <span className="w-3 h-3 bg-[#c2500a] border border-[#141210] inline-block" />
+            <div className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[#111111]">
+                <span className="w-3 h-3 bg-[#d9480f] border border-[#111111] inline-block" />
                 <strong
-                  className="text-[#141210] font-extrabold uppercase tracking-normal text-base"
+                  className="text-[#111111] font-extrabold uppercase tracking-normal text-base"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   {activeList.length} repository results
                 </strong>
-                <span className="font-mono font-bold text-[#141210]/70">
+                <span className="font-mono font-bold text-[#111111]/70">
                   ({totalFilteredLinks} link preset aktif)
                 </span>
                 {categoryFilter !== 'all' && (
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-[#eadfcb] text-[#141210] border-[3px] border-[#141210] font-bold">
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-[#ffe27a] text-[#111111] border-[3px] border-[#111111] font-bold">
                     <span>
                       Kategori:{' '}
                       {PRESET_CATEGORIES.find((c) => c.id === categoryFilter)?.label}
@@ -1807,7 +1110,7 @@ export function PresetFinderWorkspace() {
                       type="button"
                       onClick={() => setCategoryFilter('all')}
                       aria-label="Hapus filter kategori"
-                      className="hover:text-[#c2500a]"
+                      className="hover:text-[#d9480f]"
                     >
                       <X className="w-3.5 h-3.5" />
                     </button>
@@ -1817,8 +1120,8 @@ export function PresetFinderWorkspace() {
 
               <div className="flex items-center justify-between sm:justify-end gap-2.5">
                 {activeView !== 'beranda' && (
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#141210]">
-                    <SlidersHorizontal className="w-3.5 h-3.5 text-[#141210] shrink-0" />
+                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#111111]">
+                    <SlidersHorizontal className="w-3.5 h-3.5 text-[#111111] shrink-0" />
                     <span>Sort:</span>
                     <select
                       id="sort-select"
@@ -1827,7 +1130,7 @@ export function PresetFinderWorkspace() {
                       onChange={(e) =>
                         setSortBy(e.target.value as 'likes' | 'views' | 'links')
                       }
-                      className="px-2.5 py-1 text-xs font-bold bg-[#f3ebdd] border-[3px] border-[#141210] text-[#141210] focus:outline-none focus:bg-[#eadfcb]"
+                      className="px-2.5 py-1 text-xs font-bold bg-[#ece8ff] border-[3px] border-[#111111] text-[#111111] focus:outline-none focus:bg-[#ffe27a]"
                     >
                       <option value="likes">Most stars / likes</option>
                       <option value="views">Most views</option>
@@ -1839,7 +1142,7 @@ export function PresetFinderWorkspace() {
                 <button
                   type="button"
                   onClick={handleExportSavedJson}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase tracking-normal text-[#141210] bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#eadfcb] transition-colors whitespace-nowrap shrink-0"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase tracking-normal text-[#111111] bg-[#ece8ff] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#ffe27a] transition-colors whitespace-nowrap shrink-0"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   <Download className="w-3.5 h-3.5" />
@@ -1865,11 +1168,11 @@ export function PresetFinderWorkspace() {
               <div
                 role="alert"
                 data-testid="vt-no-preset-feedback"
-                className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[6px_6px_0px_#141210] overflow-hidden"
+                className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[6px_6px_0px_#111111] overflow-hidden"
               >
-                <div className="bg-[#c2500a] text-white px-4 sm:px-5 py-3 border-b-[3px] border-[#141210] flex flex-wrap items-center justify-between gap-2">
+                <div className="bg-[#d9480f] text-white px-4 sm:px-5 py-3 border-b-[3px] border-[#111111] flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
-                    <AlertTriangle className="w-5 h-5 shrink-0 fill-white text-[#c2500a]" />
+                    <AlertTriangle className="w-5 h-5 shrink-0 fill-white text-[#d9480f]" />
                     <span
                       className="text-sm sm:text-base font-extrabold uppercase tracking-normal"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
@@ -1877,7 +1180,7 @@ export function PresetFinderWorkspace() {
                       Hasil Pindai Link VT TikTok: Tidak Ada Link Preset
                     </span>
                   </div>
-                  <span className="px-2 py-0.5 bg-[#141210] text-[#eadfcb] font-mono text-xs font-bold">
+                  <span className="px-2 py-0.5 bg-[#111111] text-[#ffe27a] font-mono text-xs font-bold">
                     0 LINK PRESET DITEMUKAN
                   </span>
                 </div>
@@ -1885,23 +1188,23 @@ export function PresetFinderWorkspace() {
                 <div className="p-5 sm:p-6 space-y-4">
                   <div className="space-y-1.5">
                     <h3 data-words
-                      className="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-[#141210]"
+                      className="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-[#111111]"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
 <Words text={"VT Ini Tidak Mengandung Link Preset di Deskripsi Maupun Komentar"} />
 </h3>
-                    <p className="text-xs sm:text-sm text-[#141210]/85 font-medium leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#111111]/85 font-medium leading-relaxed">
                       {vtInspectionResult.feedbackMessage}
                     </p>
                   </div>
 
                   {/* Detail Area yang Telah Dipindai */}
-                  <div className="bg-[#f3ebdd] border-[3px] border-[#141210] p-4 space-y-2.5 text-xs">
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b-[3px] border-dashed border-[#141210]/30 pb-2">
-                      <span className="font-extrabold uppercase tracking-normal text-[#141210]">
+                  <div className="bg-[#ece8ff] border-[3px] border-[#111111] p-4 space-y-2.5 text-xs">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b-[3px] border-dashed border-[#111111]/30 pb-2">
+                      <span className="font-extrabold uppercase tracking-normal text-[#111111]">
                         Target Link VT TikTok:
                       </span>
-                      <span className="font-mono font-bold text-[#c2500a] break-all">
+                      <span className="font-mono font-bold text-[#d9480f] break-all">
                         {vtInspectionResult.vtMeta.videoUrl}
                       </span>
                     </div>
@@ -1910,10 +1213,10 @@ export function PresetFinderWorkspace() {
                       {vtInspectionResult.vtMeta.scannedSources.map((sourceName) => (
                         <div
                           key={sourceName}
-                          className="p-2.5 bg-[#fffaf0] border-[3px] border-[#141210] flex items-center justify-between gap-2"
+                          className="p-2.5 bg-[#ffffff] border-[3px] border-[#111111] flex items-center justify-between gap-2"
                         >
-                          <span className="font-bold text-[#141210]">{sourceName}</span>
-                          <span className="px-1.5 py-0.5 bg-[#141210] text-white font-mono text-[10px] font-bold whitespace-nowrap">
+                          <span className="font-bold text-[#111111]">{sourceName}</span>
+                          <span className="px-1.5 py-0.5 bg-[#111111] text-white font-mono text-[10px] font-bold whitespace-nowrap">
                             0 Link
                           </span>
                         </div>
@@ -1929,7 +1232,7 @@ export function PresetFinderWorkspace() {
                           'https://www.tiktok.com/@vkriedtz2/video/7696828668445756692'
                         )
                       }
-                      className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal text-[#141210] bg-[#eadfcb] hover:bg-[#dccfb3] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210]"
+                      className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal text-[#111111] bg-[#ffe27a] hover:bg-[#ffd23f] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111]"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
                       Coba Contoh VT yang Ada Preset (@vkriedtz2)
@@ -1938,7 +1241,7 @@ export function PresetFinderWorkspace() {
                     <button
                       type="button"
                       onClick={handleClearVtLinkScan}
-                      className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal text-[#141210] bg-[#fffaf0] hover:bg-[#f3ebdd] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210]"
+                      className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal text-[#111111] bg-[#ffffff] hover:bg-[#ece8ff] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111]"
                       style={{fontFamily: 'var(--font-display), sans-serif'}}
                     >
                       Reset &amp; Tampilkan Semua Preset Sound
@@ -1947,14 +1250,14 @@ export function PresetFinderWorkspace() {
                 </div>
               </div>
             ) : activeList.length === 0 ? (
-              <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-8 sm:p-10 text-center space-y-3">
+              <div className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] p-8 sm:p-10 text-center space-y-3">
                 <p
-                  className="text-xl font-extrabold uppercase tracking-tight text-[#141210]"
+                  className="text-xl font-extrabold uppercase tracking-tight text-[#111111]"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   Tidak ada repositori VT preset yang cocok dengan filter saat ini
                 </p>
-                <p className="text-xs sm:text-sm text-[#141210]/75 font-medium max-w-md mx-auto">
+                <p className="text-xs sm:text-sm text-[#111111]/75 font-medium max-w-md mx-auto">
                   Ubah filter kategori/platform ke “Semua”, atau klik tombol di bawah untuk
                   menampilkan seluruh daftar preset.
                 </p>
@@ -1973,7 +1276,7 @@ export function PresetFinderWorkspace() {
                         handleClearVtLinkScan();
                       }
                     }}
-                    className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal text-[#141210] bg-[#eadfcb] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] hover:bg-[#dccfb3]"
+                    className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal text-[#111111] bg-[#ffe27a] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] hover:bg-[#ffd23f]"
                     style={{fontFamily: 'var(--font-display), sans-serif'}}
                   >
                     Reset Filter &amp; Tampilkan Semua Preset
@@ -2014,12 +1317,12 @@ export function PresetFinderWorkspace() {
                     <article
                       data-card
                       key={entry.id}
-                      className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[6px_6px_0px_#141210] overflow-hidden transition-transform"
+                      className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[6px_6px_0px_#111111] overflow-hidden transition-transform"
                     >
-                      {/* Top Header Zone (First card is highlighted in Taxi Yellow #eadfcb just like "STANDARD $12.50" in IMG_1220.jpeg) */}
+                      {/* Top Header Zone (First card is highlighted in Taxi Yellow #ffe27a just like "STANDARD $12.50" in IMG_1220.jpeg) */}
                       <div
-                        className={`p-4 sm:p-5 border-b-[3px] border-[#141210] flex flex-col sm:flex-row sm:items-start justify-between gap-4 ${
-                          isTopFeatured ? 'bg-[#eadfcb]' : 'bg-[#fffaf0]'
+                        className={`p-4 sm:p-5 border-b-[3px] border-[#111111] flex flex-col sm:flex-row sm:items-start justify-between gap-4 ${
+                          isTopFeatured ? 'bg-[#ffe27a]' : 'bg-[#ffffff]'
                         }`}
                       >
                         <div className="flex items-start gap-3.5 min-w-0 flex-1">
@@ -2032,22 +1335,22 @@ export function PresetFinderWorkspace() {
                           <div className="space-y-1.5 min-w-0 flex-1">
                             {/* Repo Path Line */}
                             <div className="flex flex-wrap items-center gap-2 text-xs">
-                              <BookMarked className="w-4 h-4 text-[#141210] shrink-0" />
+                              <BookMarked className="w-4 h-4 text-[#111111] shrink-0" />
                               <button
                                 type="button"
                                 onClick={() => setSelectedEntry(entry)}
-                                className="text-left font-mono text-xs sm:text-sm font-bold text-[#141210] underline decoration-2 hover:bg-[#141210] hover:text-white px-0.5 break-all transition-colors"
+                                className="text-left font-mono text-xs sm:text-sm font-bold text-[#111111] underline decoration-2 hover:bg-[#111111] hover:text-white px-0.5 break-all transition-colors"
                               >
                                 {entry.creatorHandle.replace(/^@/, '')}
                                 <span className="mx-0.5">/</span>
                                 <span>{repoSlug}</span>
                               </button>
 
-                              <span className="px-2 py-0.5 text-[11px] font-extrabold uppercase bg-[#fffaf0] text-[#141210] border-[3px] border-[#141210] whitespace-nowrap">
+                              <span className="px-2 py-0.5 text-[11px] font-extrabold uppercase bg-[#ffffff] text-[#111111] border-[3px] border-[#111111] whitespace-nowrap">
                                 {entry.platform === 'tiktok' ? 'TikTok VT' : 'YouTube'}
                               </span>
 
-                              <span className="px-1.5 py-0.5 font-mono text-[11px] font-bold bg-[#141210] text-white tabular-nums">
+                              <span className="px-1.5 py-0.5 font-mono text-[11px] font-bold bg-[#111111] text-white tabular-nums">
                                 {activeView === 'beranda'
                                   ? `Trending #${String(idx + 1).padStart(2, '0')}`
                                   : `#${String(idx + 1).padStart(2, '0')}`}
@@ -2056,7 +1359,7 @@ export function PresetFinderWorkspace() {
 
                             {/* VT Title */}
                             <h2
-                              className="text-lg sm:text-xl font-extrabold uppercase tracking-tight text-[#141210] leading-snug"
+                              className="text-lg sm:text-xl font-extrabold uppercase tracking-tight text-[#111111] leading-snug"
                               style={{fontFamily: 'var(--font-display), sans-serif'}}
                             >
                               <button
@@ -2068,9 +1371,9 @@ export function PresetFinderWorkspace() {
                               </button>
                             </h2>
 
-                            <p className="text-xs font-semibold text-[#141210]/85">
+                            <p className="text-xs font-semibold text-[#111111]/85">
                               Sound:{' '}
-                              <strong className="font-extrabold text-[#141210]">
+                              <strong className="font-extrabold text-[#111111]">
                                 {entry.soundName}
                               </strong>
                             </p>
@@ -2080,7 +1383,7 @@ export function PresetFinderWorkspace() {
                               <button
                                 type="button"
                                 onClick={() => setCategoryFilter(catMeta.id)}
-                                className="px-2 py-0.5 bg-[#fffaf0] text-[#141210] border border-[#141210] hover:bg-[#141210] hover:text-white transition-colors"
+                                className="px-2 py-0.5 bg-[#ffffff] text-[#111111] border border-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
                               >
                                 {catMeta.badgeText}
                               </button>
@@ -2088,7 +1391,7 @@ export function PresetFinderWorkspace() {
                                 <button
                                   type="button"
                                   onClick={() => setLinkTypeFilter('am_5mb')}
-                                  className="px-2 py-0.5 bg-[#fffaf0] text-[#141210] border border-[#141210] hover:bg-[#141210] hover:text-white transition-colors"
+                                  className="px-2 py-0.5 bg-[#ffffff] text-[#111111] border border-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
                                 >
                                   preset-5mb ({summary.am5mbCount})
                                 </button>
@@ -2097,7 +1400,7 @@ export function PresetFinderWorkspace() {
                                 <button
                                   type="button"
                                   onClick={() => setLinkTypeFilter('xml_drive')}
-                                  className="px-2 py-0.5 bg-[#fffaf0] text-[#141210] border border-[#141210] hover:bg-[#141210] hover:text-white transition-colors"
+                                  className="px-2 py-0.5 bg-[#ffffff] text-[#111111] border border-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
                                 >
                                   xml-drive ({summary.xmlCount})
                                 </button>
@@ -2106,7 +1409,7 @@ export function PresetFinderWorkspace() {
                                 <button
                                   type="button"
                                   onClick={() => setLinkTypeFilter('sound_audio')}
-                                  className="px-2 py-0.5 bg-[#fffaf0] text-[#141210] border border-[#141210] hover:bg-[#141210] hover:text-white transition-colors"
+                                  className="px-2 py-0.5 bg-[#ffffff] text-[#111111] border border-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
                                 >
                                   sound-audio ({summary.soundCount})
                                 </button>
@@ -2114,17 +1417,17 @@ export function PresetFinderWorkspace() {
                             </div>
 
                             {/* Metadata Row (Category, Likes, Comments, Views, Updated) */}
-                            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 text-xs font-bold text-[#141210]/85">
+                            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 text-xs font-bold text-[#111111]/85">
                               <span className="inline-flex items-center gap-1.5">
                                 <span
-                                  className="w-3 h-3 border border-[#141210] inline-block"
+                                  className="w-3 h-3 border border-[#111111] inline-block"
                                   style={{backgroundColor: catMeta.dotColor}}
                                 />
                                 <span>{catMeta.label}</span>
                               </span>
 
-                              <span className="inline-flex items-center gap-1 font-mono tabular-nums text-[#141210]">
-                                <Heart className="w-3.5 h-3.5 text-[#c2500a] fill-[#c2500a]" />
+                              <span className="inline-flex items-center gap-1 font-mono tabular-nums text-[#111111]">
+                                <Heart className="w-3.5 h-3.5 text-[#d9480f] fill-[#d9480f]" />
                                 <strong>{entry.likesCount.toLocaleString('id-ID')}</strong>
                               </span>
 
@@ -2148,7 +1451,7 @@ export function PresetFinderWorkspace() {
                           <button
                             type="button"
                             onClick={() => setSelectedEntry(entry)}
-                            className="col-span-2 sm:col-span-1 w-full sm:w-auto h-10 flex items-stretch justify-between border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#c2500a] hover:bg-[#9a3e05] text-white transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap shrink-0"
+                            className="col-span-2 sm:col-span-1 w-full sm:w-auto h-10 flex items-stretch justify-between border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] bg-[#d9480f] hover:bg-[#b53a0a] text-white transition-transform active:translate-x-0.5 active:translate-y-0.5 whitespace-nowrap shrink-0"
                           >
                             <span
                               className="flex-1 px-3.5 text-xs sm:text-sm font-extrabold uppercase tracking-normal flex items-center justify-center gap-1.5"
@@ -2161,7 +1464,7 @@ export function PresetFinderWorkspace() {
                                   : `Lihat YT & Detail (${entry.links.length})`}
                               </span>
                             </span>
-                            <span className="w-9 shrink-0 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
+                            <span className="w-9 shrink-0 bg-[#111111] text-white flex items-center justify-center border-l-[3px] border-[#111111]">
                               <ArrowRight className="w-4 h-4" />
                             </span>
                           </button>
@@ -2170,7 +1473,7 @@ export function PresetFinderWorkspace() {
                             href={entry.platform === 'tiktok' ? tiktokHref : youtubeHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="h-10 inline-flex items-center justify-center gap-1.5 px-3 text-xs sm:text-sm font-extrabold uppercase tracking-normal text-[#141210] bg-[#fffaf0] hover:bg-[#141210] hover:text-white border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] transition-colors whitespace-nowrap shrink-0"
+                            className="h-10 inline-flex items-center justify-center gap-1.5 px-3 text-xs sm:text-sm font-extrabold uppercase tracking-normal text-[#111111] bg-[#ffffff] hover:bg-[#111111] hover:text-white border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] transition-colors whitespace-nowrap shrink-0"
                             style={{fontFamily: 'var(--font-display), sans-serif'}}
                           >
                             <span>
@@ -2187,10 +1490,10 @@ export function PresetFinderWorkspace() {
                                 ? `Hapus ${entry.vtTitle} dari daftar tersimpan`
                                 : `Simpan ${entry.vtTitle} ke daftar`
                             }
-                            className={`h-10 inline-flex items-center justify-center gap-1.5 px-3 text-xs sm:text-sm font-extrabold uppercase tracking-normal border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] transition-colors whitespace-nowrap shrink-0 ${
+                            className={`h-10 inline-flex items-center justify-center gap-1.5 px-3 text-xs sm:text-sm font-extrabold uppercase tracking-normal border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] transition-colors whitespace-nowrap shrink-0 ${
                               isSaved
-                                ? 'bg-[#141210] text-[#eadfcb]'
-                                : 'bg-[#fffaf0] text-[#141210] hover:bg-[#141210] hover:text-white'
+                                ? 'bg-[#111111] text-[#ffe27a]'
+                                : 'bg-[#ffffff] text-[#111111] hover:bg-[#111111] hover:text-white'
                             }`}
                             style={{fontFamily: 'var(--font-display), sans-serif'}}
                           >
@@ -2212,7 +1515,7 @@ export function PresetFinderWorkspace() {
                               type="button"
                               onClick={() => handleToggleSave(entry)}
                               aria-label={`Hapus ${entry.vtTitle}`}
-                              className="h-10 w-10 inline-flex items-center justify-center text-[#141210] bg-[#fffaf0] hover:bg-[#c2500a] hover:text-white border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] transition-colors justify-self-end shrink-0"
+                              className="h-10 w-10 inline-flex items-center justify-center text-[#111111] bg-[#ffffff] hover:bg-[#d9480f] hover:text-white border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] transition-colors justify-self-end shrink-0"
                             >
                               <Trash2 className="w-4 h-4" />
                             </button>
@@ -2221,8 +1524,8 @@ export function PresetFinderWorkspace() {
                       </div>
 
                       {/* Filtered Links Rangkuman Box (Pickup -> Drop-off Dashed Route Box style from IMG_1220.jpeg) */}
-                      <div className="bg-[#f3ebdd] p-3.5 sm:p-4 space-y-2.5">
-                        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#141210] border-b-[3px] border-dashed border-[#141210]/35 pb-2">
+                      <div className="bg-[#ece8ff] p-3.5 sm:p-4 space-y-2.5">
+                        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#111111] border-b-[3px] border-dashed border-[#111111]/35 pb-2">
                           <div className="flex flex-wrap items-center gap-2 font-bold">
                             <span
                               className="uppercase tracking-normal text-sm font-extrabold"
@@ -2230,7 +1533,7 @@ export function PresetFinderWorkspace() {
                             >
                               Rangkuman Link Preset:
                             </span>
-                            <span className="font-mono tabular-nums text-[#c2500a]">
+                            <span className="font-mono tabular-nums text-[#d9480f]">
                               {summary.am5mbCount > 0 && `${summary.am5mbCount}× Prst 5MB`}
                               {summary.am5mbCount > 0 && summary.xmlCount > 0 && ' · '}
                               {summary.xmlCount > 0 && `${summary.xmlCount}× Prst XML`}
@@ -2245,7 +1548,7 @@ export function PresetFinderWorkspace() {
                             <button
                               type="button"
                               onClick={() => setSelectedEntry(entry)}
-                              className="text-[#c2500a] hover:underline cursor-pointer"
+                              className="text-[#d9480f] hover:underline cursor-pointer"
                             >
                               {entry.platform === 'tiktok' ? 'Putar Video VT' : 'Putar Video YT'}
                             </button>
@@ -2255,7 +1558,7 @@ export function PresetFinderWorkspace() {
                                 href={tiktokHref}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="text-[#141210] underline hover:bg-[#eadfcb] px-1"
+                                className="text-[#111111] underline hover:bg-[#ffe27a] px-1"
                               >
                                 VT TikTok
                               </a>
@@ -2264,7 +1567,7 @@ export function PresetFinderWorkspace() {
                                 href={youtubeHref}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="text-[#141210] underline hover:bg-[#eadfcb] px-1"
+                                className="text-[#111111] underline hover:bg-[#ffe27a] px-1"
                               >
                                 Video YouTube
                               </a>
@@ -2276,25 +1579,25 @@ export function PresetFinderWorkspace() {
                           {visibleLinks.map((link, lIdx) => (
                             <div
                               key={link.id}
-                              className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-2 px-3 bg-[#fffaf0] border-[3px] border-[#141210] text-xs"
+                              className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-2 px-3 bg-[#ffffff] border-[3px] border-[#111111] text-xs"
                             >
                               <div className="min-w-0 flex-1 space-y-0.5 sm:space-y-0 sm:flex sm:items-center sm:gap-2.5">
                                 <div className="flex items-center gap-2 shrink-0">
                                   {/* Orange / Black square terminal like Pickup / Drop-off in IMG_1220.jpeg */}
                                   <span
-                                    className={`w-3 h-3 border border-[#141210] shrink-0 ${
-                                      lIdx % 2 === 0 ? 'bg-[#c2500a]' : 'bg-[#141210]'
+                                    className={`w-3 h-3 border border-[#111111] shrink-0 ${
+                                      lIdx % 2 === 0 ? 'bg-[#d9480f]' : 'bg-[#111111]'
                                     }`}
                                     aria-hidden="true"
                                   />
                                   {link.type === 'am_5mb' ? (
-                                    <Share2 className="w-3.5 h-3.5 text-[#141210] shrink-0" />
+                                    <Share2 className="w-3.5 h-3.5 text-[#111111] shrink-0" />
                                   ) : link.type === 'xml_drive' ? (
-                                    <FileCode2 className="w-3.5 h-3.5 text-[#141210] shrink-0" />
+                                    <FileCode2 className="w-3.5 h-3.5 text-[#111111] shrink-0" />
                                   ) : (
-                                    <Music className="w-3.5 h-3.5 text-[#141210] shrink-0" />
+                                    <Music className="w-3.5 h-3.5 text-[#111111] shrink-0" />
                                   )}
-                                  <span className="font-extrabold uppercase tracking-wide text-[#141210] whitespace-nowrap">
+                                  <span className="font-extrabold uppercase tracking-wide text-[#111111] whitespace-nowrap">
                                     {link.label} :
                                   </span>
                                 </div>
@@ -2302,18 +1605,18 @@ export function PresetFinderWorkspace() {
                                   href={link.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="block font-mono font-medium text-[#141210] underline decoration-[#c2500a] decoration-2 hover:bg-[#eadfcb] truncate"
+                                  className="block font-mono font-medium text-[#111111] underline decoration-[#d9480f] decoration-2 hover:bg-[#ffe27a] truncate"
                                 >
                                   {link.url}
                                 </a>
                               </div>
 
-                              <div className="flex items-center justify-end gap-1.5 shrink-0 pt-1 sm:pt-0 border-t sm:border-t-0 border-dashed border-[#141210]/30">
+                              <div className="flex items-center justify-end gap-1.5 shrink-0 pt-1 sm:pt-0 border-t sm:border-t-0 border-dashed border-[#111111]/30">
                                 {link.xmlMeta && (
                                   <button
                                     type="button"
                                     onClick={() => setSelectedEntry(entry)}
-                                    className="px-2 py-1 text-xs font-mono font-bold text-[#141210] bg-[#f3ebdd] hover:bg-[#eadfcb] border border-[#141210] transition-colors truncate max-w-[130px] sm:max-w-none"
+                                    className="px-2 py-1 text-xs font-mono font-bold text-[#111111] bg-[#ece8ff] hover:bg-[#ffe27a] border border-[#111111] transition-colors truncate max-w-[130px] sm:max-w-none"
                                   >
                                     {link.xmlMeta.fileName}
                                   </button>
@@ -2321,11 +1624,11 @@ export function PresetFinderWorkspace() {
                                 <button
                                   type="button"
                                   onClick={() => handleQuickCopy(link.url, link.id)}
-                                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-[#141210] bg-[#fffaf0] hover:bg-[#eadfcb] border-[3px] border-[#141210] transition-colors whitespace-nowrap shrink-0"
+                                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-[#111111] bg-[#ffffff] hover:bg-[#ffe27a] border-[3px] border-[#111111] transition-colors whitespace-nowrap shrink-0"
                                 >
                                   {copiedLinkKey === link.id ? (
                                     <>
-                                      <Check className="w-3 h-3 text-[#c2500a]" />
+                                      <Check className="w-3 h-3 text-[#d9480f]" />
                                       <span>Disalin</span>
                                     </>
                                   ) : (
@@ -2339,7 +1642,7 @@ export function PresetFinderWorkspace() {
                                   href={link.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-[#141210] bg-[#eadfcb] hover:bg-[#141210] hover:text-white border-[3px] border-[#141210] transition-colors whitespace-nowrap shrink-0"
+                                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-[#111111] bg-[#ffe27a] hover:bg-[#111111] hover:text-white border-[3px] border-[#111111] transition-colors whitespace-nowrap shrink-0"
                                 >
                                   <span>Buka</span>
                                   <ExternalLink className="w-3 h-3" />
@@ -2354,7 +1657,7 @@ export function PresetFinderWorkspace() {
                             <button
                               type="button"
                               onClick={() => toggleExpandCard(entry.id)}
-                              className="w-full py-2 text-xs font-extrabold uppercase tracking-normal text-[#141210] bg-[#fffaf0] hover:bg-[#eadfcb] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] inline-flex items-center justify-center gap-1.5 transition-colors"
+                              className="w-full py-2 text-xs font-extrabold uppercase tracking-normal text-[#111111] bg-[#ffffff] hover:bg-[#ffe27a] border-[3px] border-[#111111] shadow-[3px_3px_0px_#111111] inline-flex items-center justify-center gap-1.5 transition-colors"
                               style={{fontFamily: 'var(--font-display), sans-serif'}}
                             >
                               {isExpanded ? (
@@ -2380,149 +1683,17 @@ export function PresetFinderWorkspace() {
                 })}
               </div>
             )}
+            </>)}
 
-            {/* Reference & Filter Specification Section (Fare Breakdown Dotted Style from IMG_1220.jpeg) */}
-            <section
-              id="filter-rules"
-              className="grid grid-cols-1 lg:grid-cols-2 gap-5 pt-2"
-            >
-              <div className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-5 space-y-3">
-                <div className="flex items-center justify-between border-b-[3px] border-[#141210] pb-2">
-                  <h2 data-words
-                    className="text-lg font-extrabold uppercase tracking-normal text-[#141210]"
-                    style={{fontFamily: 'var(--font-display), sans-serif'}}
-                  >
-<Words text={"01. Spesifikasi Filter Link Preset Ketat"} />
-</h2>
-                  <span className="w-3.5 h-3.5 bg-[#eadfcb] border border-[#141210]" />
-                </div>
-                <p className="text-xs text-[#141210]/80 font-medium leading-relaxed">
-                  Setiap deskripsi video dan komentar VT dipindai baris demi baris. Hanya tautan
-                  yang memenuhi struktur domain preset resmi di bawah ini yang disimpan ke dalam
-                  repositori:
-                </p>
-                <div className="divide-y-2 divide-dashed divide-[#141210]/30 border-[3px] border-[#141210] text-xs font-mono bg-[#f3ebdd]">
-                  <div className="p-3 flex flex-col gap-1">
-                    <span className="font-sans font-extrabold uppercase text-[#141210]">
-                      Preset 5MB (Alight Creative Direct Share)
-                    </span>
-                    <span className="text-[#c2500a] font-bold break-all">
-                      https://alightcreative.com/am/share/u/[UID]/p/[PROJECT_ID]
-                    </span>
-                  </div>
-                  <div className="p-3 flex flex-col gap-1">
-                    <span className="font-sans font-extrabold uppercase text-[#141210]">
-                      Preset XML &amp; Folder Paket (Google Drive)
-                    </span>
-                    <span className="text-[#141210] font-bold break-all">
-                      https://drive.google.com/file/d/[FILE_ID]/view?usp=drivesdk
-                    </span>
-                  </div>
-                  <div className="p-3 flex flex-col gap-1">
-                    <span className="font-sans font-extrabold uppercase text-[#141210]">
-                      Sound Audio .m4a / .mp3 (MediaFire &amp; Google Drive)
-                    </span>
-                    <span className="text-[#141210] font-bold break-all">
-                      https://www.mediafire.com/file/[ID]/[nama_sound].m4a/file
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <div
-                id="xml-format"
-                className="bg-[#fffaf0] border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] p-5 space-y-3"
-              >
-                <div className="flex items-center justify-between border-b-[3px] border-[#141210] pb-2">
-                  <h2 data-words
-                    className="text-lg font-extrabold uppercase tracking-normal text-[#141210]"
-                    style={{fontFamily: 'var(--font-display), sans-serif'}}
-                  >
-<Words text={"02. Dukungan Inspeksi Scene XML Alight Motion"} />
-</h2>
-                  <span className="w-3.5 h-3.5 bg-[#c2500a] border border-[#141210]" />
-                </div>
-                <p className="text-xs text-[#141210]/80 font-medium leading-relaxed">
-                  Setiap tautan XML Google Drive dilengkapi pembaca struktur header{' '}
-                  <span className="font-mono font-bold text-xs text-[#141210] bg-[#eadfcb] px-1">
-                    &lt;scene&gt;
-                  </span>{' '}
-                  Alight Motion untuk memverifikasi resolusi kanvas, frame rate, dan versi aplikasi:
-                </p>
-                <pre className="p-3.5 bg-[#f3ebdd] text-[#141210] font-mono text-xs font-semibold leading-relaxed overflow-x-auto border-[3px] border-[#141210]">
-{`<?xml version='1.0' encoding='UTF-8' ?><!--
-Created by Alight Motion (http://alightmotion.com)
-5.0.272.1028400 (1028400) edd8b98
--->
-<scene title="Prstdap || 1105" width="1080" height="1920"
-  fps="60" totalTime="24516" amplatform="android">`}
-                </pre>
-              </div>
-            </section>
           </div>
         </div>
       </main>
 
-      {/* Neobrutalist Footer */}
-      <footer className="mt-8 sm:mt-12 border-t-[3px] border-[#141210] bg-[#fffaf0] px-4 sm:px-8 py-7">
-        <div className="max-w-3xl mx-auto flex flex-col items-center justify-center text-center gap-3 text-xs text-[#141210]">
-          <div className="flex flex-wrap items-center justify-center gap-2">
-            <Image
-              src="/assets/logo.svg"
-              alt="PresetFinder logo"
-              width={22}
-              height={22}
-                            className="border-[3px] border-[#141210]"
-            />
-            <span className="font-bold">Developed by</span>
-            <strong
-              className="text-base font-extrabold uppercase tracking-normal bg-[#eadfcb] px-2 py-0.5 border-[3px] border-[#141210]"
-              style={{fontFamily: 'var(--font-display), sans-serif'}}
-            >
-              SANN404 FORUM GROUP
-            </strong>
-          </div>
-
-          <p className="text-xs font-medium text-[#141210]/80 max-w-md">
-            Dapatkan update preset Alight Motion terbaru &amp; info komunitas melalui saluran resmi:
-          </p>
-
-          <a
-            href="https://whatsapp.com/channel/0029Vb6ukqnHQbS4mKP0j80L"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-stretch border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] bg-[#eadfcb] hover:bg-[#dccfb3] text-[#141210] transition-transform active:translate-x-0.5 active:translate-y-0.5"
-          >
-            <span
-              className="px-4 py-2 text-xs font-extrabold uppercase tracking-normal flex items-center gap-1.5"
-              style={{fontFamily: 'var(--font-display), sans-serif'}}
-            >
-              <span>Saluran Resmi SANN404 FORUM GROUP (WhatsApp)</span>
-            </span>
-            <span className="px-2.5 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
-              <ExternalLink className="w-3.5 h-3.5" />
-            </span>
-          </a>
-
-          <div className="flex flex-wrap items-center justify-center gap-3 pt-2 text-xs font-bold text-[#141210]/75">
-            <span>PresetFinder Studio</span>
-            <span aria-hidden="true">·</span>
-            <button
-              type="button"
-              onClick={() => setIsExtractorOpen(true)}
-              className="hover:text-[#c2500a] underline transition-colors"
-            >
-              Filter Komentar Manual
-            </button>
-            <span aria-hidden="true">·</span>
-            <button
-              type="button"
-              onClick={handleExportSavedJson}
-              className="hover:text-[#c2500a] underline transition-colors"
-            >
-              Ekspor Daftar ({savedEntries.length})
-            </button>
-          </div>
+      <footer className="mt-8 sm:mt-12 border-t-[3px] border-[#111111] bg-[#ffffff] px-4 sm:px-8 py-7">
+        <div className="max-w-3xl mx-auto flex items-center justify-center gap-3 text-sm text-[#111111]">
+          <Image src="/assets/logo.jpg" alt="PresetFinder logo" width={28} height={28} className="rounded-lg border-[3px] border-[#111111]" />
+          <span className="font-bold">Developed by</span>
+          <strong className="px-2 py-0.5 border-[3px] border-[#111111] bg-[#ffe27a] rounded-lg">eqsvsall</strong>
         </div>
       </footer>
 
