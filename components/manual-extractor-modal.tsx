@@ -122,26 +122,26 @@ export function ManualExtractorModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[#111111]/75 p-0 sm:p-6 overflow-y-auto"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[#141210]/75 p-0 sm:p-6 overflow-y-auto"
       role="dialog"
       aria-modal="true"
       aria-labelledby="extractor-modal-title"
     >
-      <div className="relative w-full max-w-2xl bg-[#F6F5F0] text-[#111111] border-t-2 sm:border-2 border-[#111111] shadow-[8px_8px_0px_#111111] overflow-hidden my-auto max-h-[92vh] sm:max-h-[90vh] flex flex-col">
+      <div className="relative w-full max-w-2xl bg-[#f3ebdd] text-[#141210] border-t-[3px] sm:border-[3px] border-[#141210] shadow-[9px_9px_0px_#141210] overflow-hidden my-auto max-h-[92vh] sm:max-h-[90vh] flex flex-col">
         {/* Top Neobrutalist Modal Header */}
-        <div className="flex items-start justify-between gap-4 px-5 py-4 border-b-2 border-[#111111] bg-[#F7B91C]">
+        <div className="flex items-start justify-between gap-4 px-5 py-4 border-b-[3px] border-[#141210] bg-[#eadfcb]">
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#111111] text-white text-[11px] font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#141210] text-white text-[11px] font-bold uppercase tracking-normal">
               <span>MANUAL LINK EXTRACTOR</span>
             </div>
             <h2
               id="extractor-modal-title"
-              className="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-[#111111]"
+              className="text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-[#141210]"
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
               Filter &amp; Ekstrak Link Preset dari Komentar / Deskripsi
             </h2>
-            <p className="text-xs font-medium text-[#111111]/85">
+            <p className="text-xs font-medium text-[#141210]/85">
               Tempel komentar VT TikTok atau deskripsi YouTube untuk menyaring otomatis hanya link
               5MB, XML Drive, dan Sound MediaFire.
             </p>
@@ -150,7 +150,7 @@ export function ManualExtractorModal({
             type="button"
             onClick={onClose}
             aria-label="Tutup modal ekstraksi"
-            className="w-9 h-9 inline-flex items-center justify-center bg-white text-[#111111] border-2 border-[#111111] shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-white transition-colors shrink-0"
+            className="w-9 h-9 inline-flex items-center justify-center bg-[#fffaf0] text-[#141210] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#141210] hover:text-white transition-colors shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -158,19 +158,19 @@ export function ManualExtractorModal({
 
         <form onSubmit={handleSubmit} className="p-5 overflow-y-auto space-y-4 flex-1">
           {errorMsg && (
-            <div className="p-3 bg-[#F25C05] text-white border-2 border-[#111111] shadow-[3px_3px_0px_#111111] text-xs font-bold flex items-center gap-2">
+            <div className="p-3 bg-[#c2500a] text-white border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] text-xs font-bold flex items-center gap-2">
               <AlertCircle className="w-4 h-4 shrink-0" />
               <span>{errorMsg}</span>
             </div>
           )}
 
           {/* Pickup/Dropoff style route box for metadata */}
-          <div className="bg-white border-2 border-[#111111] p-4 shadow-[3px_3px_0px_#111111] space-y-3">
+          <div className="bg-[#fffaf0] border-[3px] border-[#141210] p-4 shadow-[4px_4px_0px_#141210] space-y-3">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
                 <label
                   htmlFor="manual-vt-title"
-                  className="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1"
+                  className="block text-xs font-bold uppercase tracking-normal text-[#141210] mb-1"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   Judul / Nama VT
@@ -183,7 +183,7 @@ export function ManualExtractorModal({
                     setVtTitle(e.target.value);
                     setErrorMsg(null);
                   }}
-                  className="w-full px-3 py-2 text-xs sm:text-sm bg-[#F6F5F0] border-2 border-[#111111] text-[#111111] font-medium focus:outline-none focus:bg-[#F7B91C]/20"
+                  className="w-full px-3 py-2 text-xs sm:text-sm bg-[#f3ebdd] border-[3px] border-[#141210] text-[#141210] font-medium focus:outline-none focus:bg-[#eadfcb]/20"
                   placeholder="Contoh: Preset JJ Kane Full Beat"
                 />
               </div>
@@ -191,7 +191,7 @@ export function ManualExtractorModal({
               <div>
                 <label
                   htmlFor="manual-sound-name"
-                  className="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1"
+                  className="block text-xs font-bold uppercase tracking-normal text-[#141210] mb-1"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   Nama Sound
@@ -204,7 +204,7 @@ export function ManualExtractorModal({
                     setSoundName(e.target.value);
                     setErrorMsg(null);
                   }}
-                  className="w-full px-3 py-2 text-xs sm:text-sm bg-[#F6F5F0] border-2 border-[#111111] text-[#111111] font-medium focus:outline-none focus:bg-[#F7B91C]/20"
+                  className="w-full px-3 py-2 text-xs sm:text-sm bg-[#f3ebdd] border-[3px] border-[#141210] text-[#141210] font-medium focus:outline-none focus:bg-[#eadfcb]/20"
                   placeholder="Contoh: DJ Kicau Mania Viral"
                 />
               </div>
@@ -214,7 +214,7 @@ export function ManualExtractorModal({
               <div>
                 <label
                   htmlFor="manual-creator"
-                  className="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1"
+                  className="block text-xs font-bold uppercase tracking-normal text-[#141210] mb-1"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   Username Kreator
@@ -224,7 +224,7 @@ export function ManualExtractorModal({
                   type="text"
                   value={creatorHandle}
                   onChange={(e) => setCreatorHandle(e.target.value)}
-                  className="w-full px-3 py-2 text-xs sm:text-sm font-mono bg-[#F6F5F0] border-2 border-[#111111] text-[#111111] focus:outline-none focus:bg-[#F7B91C]/20"
+                  className="w-full px-3 py-2 text-xs sm:text-sm font-mono bg-[#f3ebdd] border-[3px] border-[#141210] text-[#141210] focus:outline-none focus:bg-[#eadfcb]/20"
                   placeholder="@username"
                 />
               </div>
@@ -232,7 +232,7 @@ export function ManualExtractorModal({
               <div>
                 <label
                   htmlFor="manual-platform"
-                  className="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1"
+                  className="block text-xs font-bold uppercase tracking-normal text-[#141210] mb-1"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   Platform Sumber
@@ -241,7 +241,7 @@ export function ManualExtractorModal({
                   id="manual-platform"
                   value={platform}
                   onChange={(e) => setPlatform(e.target.value as PlatformType)}
-                  className="w-full px-3 py-2 text-xs sm:text-sm font-bold bg-[#F6F5F0] border-2 border-[#111111] text-[#111111] focus:outline-none focus:bg-[#F7B91C]/20"
+                  className="w-full px-3 py-2 text-xs sm:text-sm font-bold bg-[#f3ebdd] border-[3px] border-[#141210] text-[#141210] focus:outline-none focus:bg-[#eadfcb]/20"
                 >
                   <option value="tiktok">TikTok VT</option>
                   <option value="youtube">YouTube Shorts / Video</option>
@@ -251,7 +251,7 @@ export function ManualExtractorModal({
               <div>
                 <label
                   htmlFor="manual-likes"
-                  className="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1"
+                  className="block text-xs font-bold uppercase tracking-normal text-[#141210] mb-1"
                   style={{fontFamily: 'var(--font-display), sans-serif'}}
                 >
                   Jumlah Like VT
@@ -261,18 +261,18 @@ export function ManualExtractorModal({
                   type="number"
                   value={likesCount}
                   onChange={(e) => setLikesCount(e.target.value)}
-                  className="w-full px-3 py-2 text-xs sm:text-sm font-mono tabular-nums bg-[#F6F5F0] border-2 border-[#111111] text-[#111111] focus:outline-none focus:bg-[#F7B91C]/20"
+                  className="w-full px-3 py-2 text-xs sm:text-sm font-mono tabular-nums bg-[#f3ebdd] border-[3px] border-[#141210] text-[#141210] focus:outline-none focus:bg-[#eadfcb]/20"
                   placeholder="25000"
                 />
               </div>
             </div>
           </div>
 
-          <div className="bg-white border-2 border-[#111111] p-4 shadow-[3px_3px_0px_#111111]">
+          <div className="bg-[#fffaf0] border-[3px] border-[#141210] p-4 shadow-[4px_4px_0px_#141210]">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
               <label
                 htmlFor="manual-raw-text"
-                className="block text-sm font-extrabold uppercase tracking-wider text-[#111111]"
+                className="block text-sm font-extrabold uppercase tracking-normal text-[#141210]"
                 style={{fontFamily: 'var(--font-display), sans-serif'}}
               >
                 Teks Komentar atau Deskripsi Video
@@ -285,7 +285,7 @@ export function ManualExtractorModal({
                     setCreatorHandle('@vkriedtz2');
                     setErrorMsg(null);
                   }}
-                  className="px-2.5 py-1 text-xs font-bold bg-[#F7B91C] text-[#111111] border-2 border-[#111111] shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-white transition-colors"
+                  className="px-2.5 py-1 text-xs font-bold bg-[#eadfcb] text-[#141210] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#141210] hover:text-white transition-colors"
                 >
                   Contoh 1 (@vkriedtz2)
                 </button>
@@ -296,7 +296,7 @@ export function ManualExtractorModal({
                     setCreatorHandle('@prstdap.id');
                     setErrorMsg(null);
                   }}
-                  className="px-2.5 py-1 text-xs font-bold bg-white text-[#111111] border-2 border-[#111111] shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-white transition-colors"
+                  className="px-2.5 py-1 text-xs font-bold bg-[#fffaf0] text-[#141210] border-[3px] border-[#141210] shadow-[3px_3px_0px_#141210] hover:bg-[#141210] hover:text-white transition-colors"
                 >
                   Contoh 2 (Preset 1–3)
                 </button>
@@ -310,22 +310,22 @@ export function ManualExtractorModal({
                 setRawText(e.target.value);
                 setErrorMsg(null);
               }}
-              className="w-full p-3 text-xs font-mono bg-[#F6F5F0] text-[#111111] border-2 border-[#111111] focus:outline-none focus:bg-white"
+              className="w-full p-3 text-xs font-mono bg-[#f3ebdd] text-[#141210] border-[3px] border-[#141210] focus:outline-none focus:bg-[#fffaf0]"
               placeholder="Tempel komentar yang berisi link Prst 5mb, Prst Xml, atau Sound..."
             />
           </div>
 
           {/* Live Filter Preview (Fare Breakdown style) */}
-          <div className="p-4 bg-white border-2 border-[#111111] shadow-[3px_3px_0px_#111111] space-y-2.5">
-            <div className="flex items-center justify-between text-xs border-b-2 border-dashed border-[#111111]/40 pb-2">
+          <div className="p-4 bg-[#fffaf0] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] space-y-2.5">
+            <div className="flex items-center justify-between text-xs border-b-[3px] border-dashed border-[#141210]/40 pb-2">
               <span
-                className="font-extrabold uppercase tracking-wider text-sm text-[#111111] inline-flex items-center gap-1.5"
+                className="font-extrabold uppercase tracking-normal text-sm text-[#141210] inline-flex items-center gap-1.5"
                 style={{fontFamily: 'var(--font-display), sans-serif'}}
               >
-                <Filter className="w-4 h-4 text-[#F25C05]" />
+                <Filter className="w-4 h-4 text-[#c2500a]" />
                 Hasil Penyaringan Link Otomatis
               </span>
-              <span className="font-mono font-bold tabular-nums text-[#F25C05]">
+              <span className="font-mono font-bold tabular-nums text-[#c2500a]">
                 {livePreview.links.length} link lolos · {livePreview.rejectedUrls.length} link
                 ditolak
               </span>
@@ -336,18 +336,18 @@ export function ManualExtractorModal({
                 {livePreview.links.map((item) => (
                   <li
                     key={item.id}
-                    className="flex items-center gap-2 text-[#111111] bg-[#F6F5F0] border border-[#111111] px-2.5 py-1.5 truncate"
+                    className="flex items-center gap-2 text-[#141210] bg-[#f3ebdd] border border-[#141210] px-2.5 py-1.5 truncate"
                   >
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#111111] fill-[#F7B91C] shrink-0" />
-                    <span className="font-bold text-[#111111] shrink-0">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#141210] fill-[#eadfcb] shrink-0" />
+                    <span className="font-bold text-[#141210] shrink-0">
                       [{item.label}]
                     </span>
-                    <span className="truncate text-[#111111]/80 underline">{item.url}</span>
+                    <span className="truncate text-[#141210]/80 underline">{item.url}</span>
                   </li>
                 ))}
               </ul>
             ) : (
-              <p className="text-xs text-[#111111]/70 font-medium">
+              <p className="text-xs text-[#141210]/70 font-medium">
                 Belum ada link yang cocok dengan pola Alight Creative, Google Drive, atau MediaFire.
               </p>
             )}
@@ -358,23 +358,23 @@ export function ManualExtractorModal({
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#111111] bg-white border-2 border-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#111111] hover:text-white transition-colors"
+              className="px-4 py-2.5 text-xs font-bold uppercase tracking-normal text-[#141210] bg-[#fffaf0] border-[3px] border-[#141210] shadow-[4px_4px_0px_#141210] hover:bg-[#141210] hover:text-white transition-colors"
               style={{fontFamily: 'var(--font-display), sans-serif'}}
             >
               Batal
             </button>
             <button
               type="submit"
-              className="inline-flex items-stretch border-2 border-[#111111] shadow-[4px_4px_0px_#111111] bg-[#F25C05] hover:bg-[#d94e00] text-white transition-transform active:translate-x-0.5 active:translate-y-0.5"
+              className="inline-flex items-stretch border-[3px] border-[#141210] shadow-[5px_5px_0px_#141210] bg-[#c2500a] hover:bg-[#9a3e05] text-white transition-transform active:translate-x-0.5 active:translate-y-0.5"
             >
               <span
-                className="px-4 py-2.5 text-sm font-extrabold uppercase tracking-wider flex items-center gap-1.5"
+                className="px-4 py-2.5 text-sm font-extrabold uppercase tracking-normal flex items-center gap-1.5"
                 style={{fontFamily: 'var(--font-display), sans-serif'}}
               >
                 <PlusCircle className="w-4 h-4" />
                 Simpan Hasil Filter ke Daftar VT
               </span>
-              <span className="px-3 bg-[#111111] text-white flex items-center justify-center border-l-2 border-[#111111]">
+              <span className="px-3 bg-[#141210] text-white flex items-center justify-center border-l-[3px] border-[#141210]">
                 <ArrowRight className="w-4 h-4" />
               </span>
             </button>

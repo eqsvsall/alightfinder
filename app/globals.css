@@ -1,1 +1,103 @@
 @import "tailwindcss";
+
+:root {
+  --font-display: var(--font-grotesk);
+  --font-body: var(--font-grotesk);
+  --cream: #f3ebdd;
+  --ink: #141210;
+  --burnt: #c2500a;
+}
+
+html {
+  scrollbar-width: none;
+  overflow-x: clip;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+body {
+  overflow-x: clip;
+  text-transform: lowercase;
+}
+input,
+textarea,
+select {
+  text-transform: none;
+}
+
+/* lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* serif for animated headings */
+[data-words] {
+  font-family: var(--font-fraunces), Georgia, serif !important;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.wi {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* soft brutalism: rounded corners on bordered boxes (base layer so rounded-full still wins) */
+@layer base {
+  [class*="border-[#141210]"],
+  [class*="border-[3px]"] {
+    border-radius: 12px;
+  }
+  header[class*="border-b"],
+  footer[class*="border-t"] {
+    border-radius: 0;
+  }
+}
+
+/* hover motion */
+[data-card] {
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (hover: hover) {
+  [data-card]:hover {
+    transform: translate(-3px, -3px);
+  }
+  button[class*="shadow-["],
+  a[class*="shadow-["] {
+    transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  button[class*="shadow-["]:not(:disabled):hover,
+  a[class*="shadow-["]:hover {
+    transform: translate(-2px, -2px);
+  }
+}
+button[class*="shadow-["]:not(:disabled):active {
+  transform: translate(2px, 2px);
+}
+
+:focus-visible {
+  outline: 3px solid var(--burnt);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-card],
+  button,
+  a {
+    transition: none !important;
+  }
+}

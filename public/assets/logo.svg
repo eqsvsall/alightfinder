@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PresetFinder">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#f3ebdd" stroke="#141210" stroke-width="4"/>
+  <circle cx="28" cy="28" r="14" fill="#fffaf0" stroke="#141210" stroke-width="4"/>
+  <path d="M24 21.5v13l11-6.5z" fill="#c2500a"/>
+  <path d="M38.5 38.5 50 50" stroke="#141210" stroke-width="6" stroke-linecap="round"/>
+</svg>
