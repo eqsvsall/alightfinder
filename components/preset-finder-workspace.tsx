@@ -501,7 +501,7 @@ export function PresetFinderWorkspace() {
   const initialTrendingEntries = useMemo(() => getTrendingByTopic('all', false), []);
 
   // Separate Beranda (Trending Realtime), Pencarian (Search), and Tersimpan (Saved)
-  const [activeView, setActiveView] = useState<'beranda' | 'search' | 'saved'>('search');
+  const [activeView, setActiveView] = useState<'beranda' | 'search' | 'saved'>('beranda');
 
   // Search & Filter state
   const [searchInput, setSearchInput] = useState('kicau mania');
@@ -890,13 +890,217 @@ export function PresetFinderWorkspace() {
       {/* Main Content Container */}
       <main
         id="top"
-        className="flex-1 w-full max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7 space-y-5"
+        className="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7 space-y-5"
       >
         {/* Neobrutalist 2-Column Layout: Left Sidebar + Right Main Repository Results */}
-        <div className="max-w-3xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-[285px_1fr] gap-6 items-start">
           {/* LEFT SIDEBAR */}
+          <aside className="space-y-5 lg:sticky lg:top-16">
+            {/* Top Sidebar Card: Official Alight Motion Identity with Circular Vector Emblem (like Screen 3 in IMG_1220.jpeg) */}
+            <div className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] p-4 space-y-3 relative overflow-hidden">
+              {/* Top-Right Halftone Dot Grid */}
+              <div
+                aria-hidden="true"
+                className="absolute top-3 right-3 w-7 h-7 opacity-80"
+                style={{
+                  backgroundImage: 'radial-gradient(#111111 1.25px, transparent 1.25px)',
+                  backgroundSize: '4.5px 4.5px',
+                }}
+              />
+
+              <div className="flex items-center gap-3 pr-8">
+                <div className="relative w-12 h-12 rounded-full border-[3px] border-[#111111] bg-[#ffe27a] flex items-center justify-center shrink-0 shadow-[3px_3px_0px_#111111]">
+                  <Image
+                    src="/assets/logo.jpg"
+                    alt="PresetFinder logo"
+                    width={34}
+                    height={34}
+                                        className="rounded-full border border-[#111111]"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <h2
+                    className="text-base font-extrabold uppercase tracking-tight text-[#111111] truncate"
+                    style={{fontFamily: 'var(--font-display), sans-serif'}}
+                  >
+                    Alight Motion Hub
+                  </h2>
+                  <p className="text-xs font-bold text-[#d9480f] truncate">
+                    Preset &amp; Sound VT Index
+                  </p>
+                </div>
+              </div>
+
+              <p className="text-xs text-[#111111]/80 font-medium leading-relaxed border-t-[3px] border-dashed border-[#111111]/25 pt-2.5">
+                Indeks repositori link preset{' '}
+                <strong className="bg-[#ffe27a] px-1 border border-[#111111] text-[#111111]">
+                  5MB
+                </strong>
+                ,{' '}
+                <strong className="bg-[#ece8ff] px-1 border border-[#111111] text-[#111111]">
+                  XML Drive
+                </strong>
+                , dan{' '}
+                <strong className="bg-[#ece8ff] px-1 border border-[#111111] text-[#111111]">
+                  Sound
+                </strong>{' '}
+                dari kreator VT TikTok &amp; YouTube.
+              </p>
+            </div>
+
+            {/* Manual Comment Extractor Card with Neobrutalist Split CTA */}
+            <div className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[5px_5px_0px_#111111] p-4 space-y-3">
+              <div className="flex items-center justify-between">
+                <h3 data-words
+                  className="text-sm font-extrabold uppercase tracking-normal text-[#111111]"
+                  style={{fontFamily: 'var(--font-display), sans-serif'}}
+                >
+<Words text={"Ekstraktor Komentar Manual"} />
+</h3>
+                <span className="w-3 h-3 bg-[#d9480f] border border-[#111111]" />
+              </div>
+              <p className="text-xs text-[#111111]/80 font-medium leading-relaxed">
+                Punya teks komentar atau deskripsi VT sendiri? Tempel dan saring otomatis link 5MB,
+                XML, &amp; Sound.
+              </p>
+              <button
+                type="button"
+                onClick={() => setIsExtractorOpen(true)}
+                className="w-full inline-flex items-stretch justify-between border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] bg-[#ffe27a] hover:bg-[#ffd23f] text-[#111111] transition-transform active:translate-x-0.5 active:translate-y-0.5"
+              >
+                <span
+                  className="px-3 py-2 text-xs font-extrabold uppercase tracking-normal flex items-center gap-1.5"
+                  style={{fontFamily: 'var(--font-display), sans-serif'}}
+                >
+                  <Plus className="w-4 h-4" />
+                  <span>Filter Komentar Manual</span>
+                </span>
+                <span className="px-2.5 bg-[#111111] text-white flex items-center justify-center border-l-[3px] border-[#111111]">
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </button>
+            </div>
+          </aside>
+
           {/* RIGHT MAIN COLUMN */}
           <div className="space-y-5 min-w-0">
+            {/* VIEW 1: BERANDA TRENDING REALTIME HEADER (Matches "SELECT YOUR RIDE" Hero in IMG_1220.jpeg) */}
+            {(
+              <section className="bg-[#ffffff] border-[3px] border-[#111111] shadow-[7px_7px_0px_#111111] p-5 sm:p-6 space-y-4 relative overflow-hidden">
+                {/* Top-right Halftone Dot Matrix Pattern from IMG_1220.jpeg */}
+                <div
+                  aria-hidden="true"
+                  className="hidden sm:block absolute top-4 right-4 w-11 h-11 opacity-85"
+                  style={{
+                    backgroundImage: 'radial-gradient(#111111 1.5px, transparent 1.5px)',
+                    backgroundSize: '6px 6px',
+                  }}
+                />
+
+                <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-5">
+                  <div className="space-y-2 max-w-xl">
+                    <div className="flex flex-wrap items-center gap-2 text-xs">
+                      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#d9480f] text-white border border-[#111111] font-extrabold uppercase tracking-normal">
+                        <Radio className="w-3.5 h-3.5" />
+                        <span>LIVE TRENDING REPOSITORIES</span>
+                      </span>
+                      <span className="text-[#111111]/75 font-mono font-bold tabular-nums">
+                        Update terakhir:{' '}
+                        <strong className="text-[#111111] underline decoration-[#d9480f] decoration-2">
+                          {lastTrendingSync}
+                        </strong>
+                      </span>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <h1 data-words
+                        className="text-2xl sm:text-4xl font-extrabold uppercase text-[#111111] tracking-tight leading-[1.05]"
+                        style={{
+                          fontFamily: 'var(--font-display), sans-serif',
+                          textWrap: 'balance',
+                        }}
+                      >
+<Words text={"Beranda Preset Trending Realtime dengan Like Terbanyak"} />
+</h1>
+                      {/* Signature Diagonal Yellow & Black Touching Squares from IMG_1220.jpeg */}
+                      <div className="relative w-8 h-8 shrink-0 mt-1 hidden sm:block" aria-hidden="true">
+                        <span className="absolute top-0 left-0 w-4 h-4 bg-[#ffe27a] border border-[#111111]" />
+                        <span className="absolute bottom-0 right-0 w-4 h-4 bg-[#111111]" />
+                      </div>
+                    </div>
+
+                    <p className="text-xs sm:text-sm text-[#111111]/80 font-medium leading-relaxed">
+                      Daftar repositori VT preset Alight Motion yang sedang viral di TikTok &amp;
+                      YouTube saat ini, diurutkan otomatis berdasarkan jumlah{' '}
+                      <strong className="font-extrabold text-[#111111] bg-[#ffe27a]/50 px-1">
+                        Like terbanyak
+                      </strong>
+                      .
+                    </p>
+
+                    <div className="flex flex-wrap items-center gap-2.5 pt-1">
+                      <button
+                        type="button"
+                        onClick={() => fetchTrendingRealtime(trendingCategory, true)}
+                        disabled={isTrendingLoading}
+                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs font-extrabold uppercase tracking-normal text-[#111111] bg-[#ffffff] hover:bg-[#ece8ff] border-[3px] border-[#111111] shadow-[4px_4px_0px_#111111] disabled:opacity-60 transition-colors whitespace-nowrap"
+                        style={{fontFamily: 'var(--font-display), sans-serif'}}
+                      >
+                        <RefreshCw
+                          className={`w-3.5 h-3.5 ${
+                            isTrendingLoading ? 'animate-spin text-[#d9480f]' : ''
+                          }`}
+                        />
+                        <span>{isTrendingLoading ? 'Menyinkronkan...' : 'Perbarui Tren'}</span>
+                      </button>
+
+                    </div>
+                  </div>
+
+                  {/* Neobrutalist Yellow/Black Cruiser Illustration */}
+                  <div className="flex justify-center xl:justify-end xl:pr-6">
+                    <NeobrutalistHeroIllustration />
+                  </div>
+                </div>
+
+                {/* Trending Topics Bar */}
+                <div className="flex flex-wrap items-center justify-between gap-3 pt-3.5 border-t-[3px] border-[#111111]">
+                  <div className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0 w-full sm:w-auto">
+                    <span
+                      className="text-xs font-extrabold uppercase tracking-normal text-[#111111] whitespace-nowrap shrink-0 mr-1"
+                      style={{fontFamily: 'var(--font-display), sans-serif'}}
+                    >
+                      Topik Tren:
+                    </span>
+                    {TRENDING_CATEGORIES.map((cat) => (
+                      <button
+                        key={cat.id}
+                        type="button"
+                        onClick={() => handleSelectTrendingCategory(cat.id)}
+                        className={`px-3 py-1 text-xs font-bold border-[3px] border-[#111111] transition-colors whitespace-nowrap shrink-0 ${
+                          trendingCategory === cat.id
+                            ? 'bg-[#111111] text-[#ffe27a] shadow-[3px_3px_0px_#d9480f]'
+                            : 'bg-[#ece8ff] text-[#111111] hover:bg-[#ffe27a]'
+                        }`}
+                      >
+                        #{cat.label.toLowerCase().replace(/\s+/g, '-')}
+                      </button>
+                    ))}
+                  </div>
+
+                  <label className="inline-flex items-center gap-2 text-xs font-bold text-[#111111] cursor-pointer select-none">
+                    <input
+                      type="checkbox"
+                      checked={isAutoRealtime}
+                      onChange={(e) => setIsAutoRealtime(e.target.checked)}
+                      className="w-4 h-4 accent-[#111111] border-[3px] border-[#111111]"
+                    />
+                    <span>Auto-Update Realtime (45 dtk)</span>
+                  </label>
+                </div>
+              </section>
+            )}
+
             {/* FITUR BARU: CARI & FILTER BERDASARKAN LINK VT TIKTOK (Visible on Beranda & Pencarian) */}
             {activeView !== 'saved' && (
               <section
