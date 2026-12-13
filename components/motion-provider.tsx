@@ -66,6 +66,7 @@ export function MotionProvider() {
             }),
         });
       }
+      return added;
     };
 
     scan();
